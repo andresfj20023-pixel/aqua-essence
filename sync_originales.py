@@ -63,7 +63,12 @@ KNOWN_HOUSES = [
 ]
 
 def clean_text(s):
-    return re.sub(r'\s+', ' ', s or '').strip()
+    if not s:
+        return ''
+    import html
+    s = html.unescape(s)
+    s = s.replace('&#8217;', "'").replace('&#8216;', "'").replace('&#8220;', '"').replace('&#8221;', '"').replace('&#038;', '&')
+    return re.sub(r'\s+', ' ', s).strip()
 
 def is_decant(title):
     t = (title or '').lower()

@@ -3269,7 +3269,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-2099",
-    "name": "Emporio Armani Because It&#8217;s You EDP 100 ml",
+    "name": "Emporio Armani Because It’s You EDP 100 ml",
     "brand": "Armani",
     "variant": "100% Original Sellado · Código Batch",
     "price": 440000,
@@ -5417,7 +5417,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1438",
-    "name": "Cacharel Anaïs Anaïs L&#8217;Original",
+    "name": "Cacharel Anaïs Anaïs L’Original",
     "brand": "Cacharel Ana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 230000,
@@ -7493,7 +7493,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1710",
-    "name": "Christian Dior J&#8217;ADORE",
+    "name": "Christian Dior J’ADORE",
     "brand": "Dior",
     "variant": "100% Original Sellado · Código Batch",
     "price": 659800,
@@ -8045,7 +8045,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1144",
-    "name": "Dolce &#038; Gabbana The One EDP",
+    "name": "Dolce & Gabbana The One EDP",
     "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 360000,
@@ -8057,7 +8057,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1505",
-    "name": "Dolce &#038; Gabbana The One for Men EDT",
+    "name": "Dolce & Gabbana The One for Men EDT",
     "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 330000,
@@ -8093,8 +8093,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1739",
-    "name": "DOLCE &amp; GABBANA FLORAL DROPS ( sin Caja ) 100 ML",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "DOLCE & GABBANA FLORAL DROPS ( sin Caja ) 100 ML",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 259000,
     "image": "https://disperfumes.com/wp-content/uploads/2024/02/DOLCE-GABBANA-FLORAL-DROPS.jpg",
@@ -8105,8 +8105,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1741",
-    "name": "DOLCE &amp; GABBANA LIGHT BLUE EAU INTENSE 100 ML TESTER",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "DOLCE & GABBANA LIGHT BLUE EAU INTENSE 100 ML TESTER",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 390000,
     "image": "https://disperfumes.com/wp-content/uploads/2024/02/DOLCE-GABBANA-LIGHT-BLUE-INTENSE.webp",
@@ -8117,8 +8117,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1740",
-    "name": "DOLCE &amp; GABBANA LIGHT BLUE ITALIAN LOVE",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "DOLCE & GABBANA LIGHT BLUE ITALIAN LOVE",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 500000,
     "image": "https://disperfumes.com/wp-content/uploads/2024/02/DOLCE-GABBANA-LIGHT-BLUE-ITALIAN-LOVE-1.jpg",
@@ -8129,8 +8129,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1742",
-    "name": "DOLCE &amp; GABBANA Q BY EDP",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "DOLCE & GABBANA Q BY EDP",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 400000,
     "image": "https://disperfumes.com/wp-content/uploads/2024/02/DOLCE-GABBANA-Q-BY.jpg",
@@ -8141,8 +8141,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1674",
-    "name": "Dolce &amp; Gabbana Devotion Dama 100 ml",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Devotion Dama 100 ml",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 390000,
     "image": "https://disperfumes.com/wp-content/uploads/2024/11/dolcegabbanadevotion.webp",
@@ -8153,8 +8153,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1503",
-    "name": "Dolce &amp; Gabbana K EDP 100 mililitros",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana K EDP 100 mililitros",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 430000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Dolce-Gabanna-K-EDP-2.webp",
@@ -8165,8 +8165,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-2046",
-    "name": "Dolce &amp; Gabbana K EDT 200 mililitros ( extra contenido )",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana K EDT 200 mililitros ( extra contenido )",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 450000,
     "image": "https://disperfumes.com/wp-content/uploads/2022/11/DOLCE-GABBANA-K-EDT-HOMBRE-2.jpg",
@@ -8177,8 +8177,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1502",
-    "name": "Dolce &amp; Gabbana K Intense ( sin caja 100 ml )",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana K Intense ( sin caja 100 ml )",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 310000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/DolcegabbanaKIntense.webp",
@@ -8189,8 +8189,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-2094",
-    "name": "Dolce &amp; Gabbana Light Blue EDT",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Light Blue EDT",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 260000,
     "image": "https://disperfumes.com/wp-content/uploads/2022/11/DOLCE-GABBANA-LIGHT-BLUE-EDT-DAMA-2.jpg",
@@ -8201,8 +8201,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1413",
-    "name": "Dolce &amp; Gabbana Light Blue Eau Intense For Women",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Light Blue Eau Intense For Women",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 450000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/02/Light-blue-2.webp",
@@ -8213,8 +8213,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1336",
-    "name": "Dolce &amp; Gabbana Light Blue Pour Homme (Tester)",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Light Blue Pour Homme (Tester)",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 270000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/03/Light-blue-hm-2.webp",
@@ -8225,8 +8225,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-2045",
-    "name": "Dolce &amp; Gabbana Light Blue Pour Homme EDT 125 ml",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Light Blue Pour Homme EDT 125 ml",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 320000,
     "image": "https://disperfumes.com/wp-content/uploads/2022/11/DOLCE-GABBANA-LIGHT-BLUE-POUR-HOMME-EDT-HOMBRE-2.jpg",
@@ -8237,8 +8237,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1506",
-    "name": "Dolce &amp; Gabbana Light Blue Pour Homme( Eau Intense )200 mililitros",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Light Blue Pour Homme( Eau Intense )200 mililitros",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 460000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Dolce-gabanna-light-blue-intense-2.webp",
@@ -8249,8 +8249,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1509",
-    "name": "Dolce &amp; Gabbana Pour Homme EDT",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Pour Homme EDT",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 320000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/v7xglrsf9tpqridrc9vsloeex8ru7f3e1zuq2cwks4d5gh3ie50mhtgb5mdh-w500-q85.jpg",
@@ -8261,8 +8261,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1507",
-    "name": "Dolce &amp; Gabbana Pour Homme Intenso 200 mililitros (extra grande)",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Pour Homme Intenso 200 mililitros (extra grande)",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 440000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Dolce-gabanna-intenso-2.webp",
@@ -8273,8 +8273,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1243",
-    "name": "Dolce &amp; Gabbana Q by Dolce &amp; EDP Intense",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana Q by Dolce & EDP Intense",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 359800,
     "image": "https://disperfumes.com/wp-content/uploads/2025/05/375x500.89376.jpg",
@@ -8285,8 +8285,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1504",
-    "name": "Dolce &amp; Gabbana The One for Men EDP 100 mililitros",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "Dolce & Gabbana The One for Men EDP 100 mililitros",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 320000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Dolce-gabanna-the-one-EDP-men-2.webp",
@@ -8297,8 +8297,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1501",
-    "name": "dolce &amp; gabbana Q edp intense",
-    "brand": "Dolce &amp; Gabbana",
+    "name": "dolce & gabbana Q edp intense",
+    "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
     "price": 380000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Pefumes-3.jpg",
@@ -8309,7 +8309,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1244",
-    "name": "Dolce &#038; Gabbana L´Imperatrice",
+    "name": "Dolce & Gabbana L´Imperatrice",
     "brand": "Dolce 038",
     "variant": "100% Original Sellado · Código Batch",
     "price": 290000,
@@ -11909,7 +11909,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1210",
-    "name": "Issey Miyake Issey Miyake L&#8217;Eau d&#8217;Issey Pour Homme Intense",
+    "name": "Issey Miyake Issey Miyake L’Eau d’Issey Pour Homme Intense",
     "brand": "Issey Miyake",
     "variant": "100% Original Sellado · Código Batch",
     "price": 200000,
@@ -11921,7 +11921,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1209",
-    "name": "Issey Miyake L&#8217;Eau Bleue d&#8217;Issey Pour Homme",
+    "name": "Issey Miyake L’Eau Bleue d’Issey Pour Homme",
     "brand": "Issey Miyake",
     "variant": "100% Original Sellado · Código Batch",
     "price": 280000,
@@ -11933,7 +11933,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1471",
-    "name": "Issey Miyake L&#8217;Eau d&#8217;Issey Pour Femme",
+    "name": "Issey Miyake L’Eau d’Issey Pour Femme",
     "brand": "Issey Miyake",
     "variant": "100% Original Sellado · Código Batch",
     "price": 259800,
@@ -11945,7 +11945,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1470",
-    "name": "Issey Miyake L&#8217;Eau d&#8217;Issey Pour Homme",
+    "name": "Issey Miyake L’Eau d’Issey Pour Homme",
     "brand": "Issey Miyake",
     "variant": "100% Original Sellado · Código Batch",
     "price": 220000,
@@ -11957,7 +11957,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1211",
-    "name": "Issey Miyake L&#8217;Eau d&#8217;Issey Pour Homme Sport",
+    "name": "Issey Miyake L’Eau d’Issey Pour Homme Sport",
     "brand": "Issey Miyake",
     "variant": "100% Original Sellado · Código Batch",
     "price": 210000,
@@ -11993,7 +11993,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1234",
-    "name": "issey miyake nectar d&#8217;issey première fleur",
+    "name": "issey miyake nectar d’issey première fleur",
     "brand": "Issey Miyake",
     "variant": "100% Original Sellado · Código Batch",
     "price": 450000,
@@ -13373,7 +13373,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1046",
-    "name": "Flower by Kenzo L&#8217;Absolue Kenzo",
+    "name": "Flower by Kenzo L’Absolue Kenzo",
     "brand": "Kenzo",
     "variant": "100% Original Sellado · Código Batch",
     "price": 309800,
@@ -13949,7 +13949,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-2059",
-    "name": "Lacoste Eau de Lacoste L.12.12 Blanc &#8211; Pure EDT 100 ml",
+    "name": "Lacoste Eau de Lacoste L.12.12 Blanc – Pure EDT 100 ml",
     "brand": "Lacoste",
     "variant": "100% Original Sellado · Código Batch",
     "price": 280000,
@@ -14261,7 +14261,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1902",
-    "name": "LATTAFA BADE&#8217;E AL OUD HONOR &amp; GLORY",
+    "name": "LATTAFA BADE’E AL OUD HONOR & GLORY",
     "brand": "Lattafa",
     "variant": "100% Original Sellado · Código Batch",
     "price": 209800,
@@ -14273,7 +14273,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1903",
-    "name": "LATTAFA BADE&#8217;E AL OUD SUBLIME",
+    "name": "LATTAFA BADE’E AL OUD SUBLIME",
     "brand": "Lattafa",
     "variant": "100% Original Sellado · Código Batch",
     "price": 210000,
@@ -17597,7 +17597,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-2106",
-    "name": "Mont Blanc Presence D&#8217;une Femme EDT 75 ml",
+    "name": "Mont Blanc Presence D’une Femme EDT 75 ml",
     "brand": "Mont Blanc",
     "variant": "100% Original Sellado · Código Batch",
     "price": 240000,
@@ -17921,7 +17921,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1197",
-    "name": "Montale Amber &amp; Spices",
+    "name": "Montale Amber & Spices",
     "brand": "Montale",
     "variant": "100% Original Sellado · Código Batch",
     "price": 730000,
@@ -18221,7 +18221,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1195",
-    "name": "Montale Wood &amp; Spices",
+    "name": "Montale Wood & Spices",
     "brand": "Montale",
     "variant": "100% Original Sellado · Código Batch",
     "price": 359800,
@@ -22925,7 +22925,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-2120",
-    "name": "Tous L&#8217;Eau De Parfum EDP",
+    "name": "Tous L’Eau De Parfum EDP",
     "brand": "Tous",
     "variant": "100% Original Sellado · Código Batch",
     "price": 240000,
@@ -24161,8 +24161,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1661",
-    "name": "VIKTOR &amp; ROLF SPICEBOMB",
-    "brand": "Viktor &amp; Rolf",
+    "name": "VIKTOR & ROLF SPICEBOMB",
+    "brand": "Viktor & Rolf",
     "variant": "100% Original Sellado · Código Batch",
     "price": 410000,
     "image": "https://disperfumes.com/wp-content/uploads/2024/11/spice-bomb-viktor-rolf-perfumes-836.webp",
@@ -24173,8 +24173,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1370",
-    "name": "Viktor &amp; Rolf Flowerbomb (Tester)",
-    "brand": "Viktor &amp; Rolf",
+    "name": "Viktor & Rolf Flowerbomb (Tester)",
+    "brand": "Viktor & Rolf",
     "variant": "100% Original Sellado · Código Batch",
     "price": 360000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/03/Flowerbomb-2-1.webp",
@@ -24185,8 +24185,8 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1045",
-    "name": "Viktor &amp; Rolf spicebomb dark leather",
-    "brand": "Viktor &amp; Rolf",
+    "name": "Viktor & Rolf spicebomb dark leather",
+    "brand": "Viktor & Rolf",
     "variant": "100% Original Sellado · Código Batch",
     "price": 540000,
     "image": "https://disperfumes.com/wp-content/uploads/2025/10/Spicebomb_dark_leather_d9976372-3ab8-44f2-8c12-a1cd43bd402d.webp",
@@ -24197,7 +24197,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-1354",
-    "name": "Viktor &#038; Rolf Spicebomb Night Vision (Tester)",
+    "name": "Viktor & Rolf Spicebomb Night Vision (Tester)",
     "brand": "Viktor 038",
     "variant": "100% Original Sellado · Código Batch",
     "price": 360000,

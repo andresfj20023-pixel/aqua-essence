@@ -1879,7 +1879,20 @@
                 return;
             }
 
-            grid.innerHTML = matches.slice(0, 24).map(p => renderProductCard(p)).join('');
+            const limit = 48;
+            let cardsHTML = matches.slice(0, limit).map(p => renderProductCard(p)).join('');
+            if (matches.length > limit) {
+                cardsHTML += `
+                    <div class="col-span-full text-center py-6">
+                        <p class="text-xs text-[#777777] mb-2">Mostrando los primeros ${limit} de ${matches.length} perfumes encontrados.</p>
+                        <button type="button" onclick="navigate('originales'); document.getElementById('search-originales').value='${q}'; onOriginalsSearch();"
+                            class="px-5 py-2.5 rounded-full bg-[#111111] text-white text-xs font-semibold hover:bg-[#333333] transition cursor-pointer">
+                            Ver todos en Perfumes Originales (${origMatches.length}) →
+                        </button>
+                    </div>
+                `;
+            }
+            grid.innerHTML = cardsHTML;
         }
 
         function renderDefaultFeatured() {
@@ -1908,13 +1921,57 @@
         }
 
         // -------------------------------------------------------------
-        // MOTOR DE BÚSQUEDA INTELIGENTE MULTI-PALABRA (Insensible a tildes, mayúsculas y orden)
+        // MOTOR DE BÚSQUEDA INTELIGENTE MULTI-PALABRA
+        // Insensible a tildes, mayúsculas, orden, sinónimos y stop-words
         // -------------------------------------------------------------
+        const SEARCH_STOPWORDS = new Set([
+            'perfume', 'perfumes', 'locion', 'lociones', 'fragancia', 'fragancias',
+            'colonia', 'colonias', 'extracto', 'eau', 'original', 'originales',
+            'de', 'del', 'la', 'el', 'los', 'las', 'un', 'una', 'para', 'por', 'con'
+        ]);
+
+        const SEARCH_SYNONYMS = {
+            'one': ['1', 'one'],
+            '1': ['one', '1'],
+            'two': ['2', 'two'],
+            '2': ['two', '2'],
+            'blue': ['bleu', 'blue'],
+            'bleu': ['blue', 'bleu'],
+            'aqua': ['acqua', 'aqua'],
+            'acqua': ['aqua', 'acqua'],
+            'jpg': ['jean paul gaultier', 'jean paul', 'jpg'],
+            'ysl': ['yves saint laurent', 'ysl'],
+            'ch': ['carolina herrera', 'ch'],
+            'jadore': ['jadore', 'j adore', 'adore'],
+            'montblanc': ['mont blanc', 'montblanc'],
+            'pacorabanne': ['paco rabanne', 'pacorabanne'],
+            'victor': ['viktor', 'victor'],
+            'viktor': ['victor', 'viktor'],
+            'dg': ['dolce gabbana', 'dg'],
+            'd&g': ['dolce gabbana', 'dg']
+        };
+
+        function decodeHTMLEntities(str) {
+            if (!str) return '';
+            return str
+                .replace(/&#8217;/g, "'")
+                .replace(/&#8216;/g, "'")
+                .replace(/&#8220;/g, '"')
+                .replace(/&#8221;/g, '"')
+                .replace(/&#038;/g, '&')
+                .replace(/&amp;/g, '&')
+                .replace(/&quot;/g, '"')
+                .replace(/&#39;/g, "'");
+        }
+
         function normalizeSearchText(str) {
-            return (str || '')
+            if (!str) return '';
+            let s = decodeHTMLEntities(str);
+            return s
                 .toLowerCase()
                 .normalize('NFD')
                 .replace(/[\u0300-\u036f]/g, '')
+                .replace(/j['\s]?adore/gi, 'jadore')
                 .replace(/(\d+)([a-zA-Z]+)/g, '$1 $2')
                 .replace(/([a-zA-Z]+)(\d+)/g, '$1 $2')
                 .replace(/[^a-z0-9\s]/g, ' ')
@@ -1925,10 +1982,24 @@
         function matchSearchQuery(searchQuery, ...targetFields) {
             const cleanQuery = normalizeSearchText(searchQuery);
             if (!cleanQuery) return true;
-            const tokens = cleanQuery.split(' ').filter(Boolean);
-            if (tokens.length === 0) return true;
+            const rawTokens = cleanQuery.split(' ').filter(Boolean);
+            if (rawTokens.length === 0) return true;
+
+            // Filtrar palabras vacías (ej: "perfume dior" busca "dior" sin fallar por "perfume")
+            let tokens = rawTokens.filter(t => !SEARCH_STOPWORDS.has(t));
+            if (tokens.length === 0) tokens = rawTokens;
+
             const combinedTarget = normalizeSearchText(targetFields.filter(Boolean).join(' '));
-            return tokens.every(token => combinedTarget.includes(token));
+            const targetSquashed = combinedTarget.replace(/\s+/g, '');
+
+            return tokens.every(token => {
+                const variants = SEARCH_SYNONYMS[token] || [token];
+                return variants.some(v => {
+                    const normV = normalizeSearchText(v);
+                    const vSquashed = normV.replace(/\s+/g, '');
+                    return combinedTarget.includes(normV) || (vSquashed.length >= 3 && targetSquashed.includes(vSquashed));
+                });
+            });
         }
 
         // -------------------------------------------------------------
