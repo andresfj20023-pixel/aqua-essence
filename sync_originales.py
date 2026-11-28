@@ -513,6 +513,8 @@ def main():
             'brand': p['brand'],
             'variant': p['variant'],
             'price': p['price'],
+            'basePrice': p.get('basePrice', p['price'] - 60000),
+            'supplier': p.get('supplier', 'Disperfumes' if 'disperfumes' in p.get('image', '') else 'Disfragancias'),
             'image': p['image'],
             'compared': p.get('compared', False),
             'badge': p.get('badge', 'Original 100%'),

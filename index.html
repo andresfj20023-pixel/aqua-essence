@@ -2569,7 +2569,10 @@
                     productId: p.id,
                     name: p.name,
                     brand: p.brand,
+                    category: p.category,
                     categoryLabel: p.categoryLabel,
+                    supplier: p.supplier || (p.image && p.image.includes('disperfumes') ? 'Disperfumes' : (p.image && p.image.includes('shopify') ? 'Disfragancias' : '')),
+                    basePrice: p.basePrice || (p.category === 'original' ? p.price - 60000 : null),
                     variant,
                     price,
                     image: p.image || null,
@@ -3026,9 +3029,29 @@
         // Envío directo de correos al pulsar "Pagar": Notificación al Administrador y Confirmación al Cliente (Estilo Clemont)
         function sendOrderEmails(order, user) {
             const adminEmail = 'andresfj20023@gmail.com';
-            const prodList = (order.items || []).map(i => `• ${i.qty}x ${i.name} [${i.variant}] = $${(i.price * i.qty).toLocaleString('es-CO')} COP`).join('\n');
+            const prodListClient = (order.items || []).map(i => `• ${i.qty}x ${i.name} [${i.variant}] = $${(i.price * i.qty).toLocaleString('es-CO')} COP`).join('\n');
             const totalFmt = `$${Number(order.total || 0).toLocaleString('es-CO')} COP`;
             const subtotalFmt = `$${Number(order.subtotal || order.total || 0).toLocaleString('es-CO')} COP`;
+
+            // Desglose técnico con proveedor (Disfragancias o Disperfumes) y costo mayorista exclusivamente para el Administrador
+            const prodListAdmin = (order.items || []).map(i => {
+                let supplierDetails = '';
+                const isOriginal = i.category === 'original' || (i.categoryLabel || '').includes('Original') || (i.variant || '').includes('Original');
+                if (isOriginal) {
+                    const prov = i.supplier || (i.image && i.image.includes('disperfumes') ? 'Disperfumes' : (i.image && i.image.includes('shopify') ? 'Disfragancias' : 'Disperfumes / Disfragancias'));
+                    const costoBase = i.basePrice || (i.price - 60000);
+                    supplierDetails = `\n    └ 🏷️ PROVEEDOR: ${prov} (Costo base: $${costoBase.toLocaleString('es-CO')} COP | Margen ganado: +$60.000 COP)`;
+                }
+                return `• ${i.qty}x ${i.name} [${i.variant}] = $${(i.price * i.qty).toLocaleString('es-CO')} COP${supplierDetails}`;
+            }).join('\n');
+
+            const provOriginalesSummary = (order.items || [])
+                .filter(i => i.category === 'original' || (i.categoryLabel || '').includes('Original') || (i.variant || '').includes('Original'))
+                .map(i => {
+                    const prov = i.supplier || (i.image && i.image.includes('disperfumes') ? 'Disperfumes' : (i.image && i.image.includes('shopify') ? 'Disfragancias' : 'Disperfumes / Disfragancias'));
+                    const costoBase = i.basePrice || (i.price - 60000);
+                    return `• ${i.name}: Comprar en ${prov} (Costo mayorista: $${costoBase.toLocaleString('es-CO')} COP)`;
+                }).join('\n');
 
             // 1. Notificación al Administrador (andresfj20023@gmail.com)
             const adminPayload = {
@@ -3047,13 +3070,14 @@
                 Direccion_Entrega: user.direccion,
                 Metodo_Envio: order.shippingText || 'Estándar',
                 Total_COP: totalFmt,
-                Productos_Solicitados: prodList,
+                Productos_Solicitados: prodListAdmin,
+                DONDE_COMPRAR_ORIGINALES: provOriginalesSummary || 'No incluye perfumes originales (Son fragancias propias o réplicas)',
                 Instrucciones: 'El cliente debe consignar a Bancolombia 10362869492 o Llave 1001132365 y enviar el comprobante con el número de pedido al WhatsApp 3206062038 para validación manual.'
             };
 
             sendFormEmail(adminEmail, adminPayload);
 
-            // 2. Correo de Confirmación de Pedido al Cliente (Estilo Clemont)
+            // 2. Correo de Confirmación de Pedido al Cliente (Estilo Clemont - sin revelar proveedores ni costos)
             if (user.correo && user.correo.includes('@')) {
                 const clientPayload = {
                     _subject: `Confirmación de pedido #${order.orderCode} - Aqua Essence`,
@@ -3068,7 +3092,7 @@
                     Telefono: user.telefono,
                     Direccion_de_Entrega: `${user.direccion}, ${user.ciudad}`,
                     Metodo_de_Envio: order.shippingText || 'Estándar',
-                    Resumen_del_Pedido: prodList,
+                    Resumen_del_Pedido: prodListClient,
                     Subtotal: subtotalFmt,
                     Total_a_Pagar: totalFmt,
                     Datos_de_Pago: 'Bancolombia Ahorros: 10362869492 | Llave: 1001132365',
@@ -3994,16 +4018,26 @@ TOTAL A RECAUDAR / COBRAR: $${Number(o.total || 0).toLocaleString('es-CO')} COP
                 if (o.status === 'Entregado') statusBadgeBg = 'bg-emerald-100 text-emerald-800 border-emerald-300';
                 if (o.status === 'Cancelado') statusBadgeBg = 'bg-rose-100 text-rose-800 border-rose-300';
 
-                const itemsRender = (o.items || []).map(i => `
+                const itemsRender = (o.items || []).map(i => {
+                    let provBadge = '';
+                    const isOriginal = i.category === 'original' || (i.categoryLabel || '').includes('Original') || (i.variant || '').includes('Original');
+                    if (isOriginal) {
+                        const prov = i.supplier || (i.image && i.image.includes('disperfumes') ? 'Disperfumes' : (i.image && i.image.includes('shopify') ? 'Disfragancias' : 'Disperfumes'));
+                        const costo = i.basePrice || (i.price - 60000);
+                        provBadge = `<span class="ml-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200">📦 Comprar en ${prov} ($${costo.toLocaleString('es-CO')})</span>`;
+                    }
+                    return `
                     <div class="flex items-center justify-between text-xs py-1 border-b border-[#FAF9F6] last:border-0">
                         <div>
                             <span class="font-bold text-[#111111]">${i.qty}x</span> 
                             <span class="text-[#333333]">${i.name}</span>
                             <span class="text-[10px] text-[#777777] ml-1">(${i.variant})</span>
+                            ${provBadge}
                         </div>
                         <span class="font-semibold text-[#111111]">$${(i.price * i.qty).toLocaleString('es-CO')}</span>
                     </div>
-                `).join('');
+                `;
+                }).join('');
 
                 return `
                     <div class="p-4 sm:p-5 rounded-2xl bg-white border border-[#E6E4DF] shadow-xs space-y-4 hover:border-[#BBBBBB] transition">
