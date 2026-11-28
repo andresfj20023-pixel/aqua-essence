@@ -431,7 +431,15 @@
                             <span id="orig-sync-info">Garantía de autenticidad · Envíos asegurados a toda
                                 Colombia</span>
                         </div>
-                        <div id="orig-count-indicator" class="text-xs text-[#777777] font-medium"></div>
+                        <div class="flex items-center gap-3">
+                            <button type="button"
+                                onclick="document.getElementById('search-originales').value=''; currentOriginalsPage=1; renderOriginales(true);"
+                                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 hover:bg-amber-500/20 text-amber-800 border border-amber-500/30 text-[11px] font-bold transition cursor-pointer"
+                                title="Ver los 60 perfumes más vendidos en las páginas 1 a 5">
+                                <span>🔥</span> Top 60 Más Vendidos (Págs. 1 a 5)
+                            </button>
+                            <div id="orig-count-indicator" class="text-xs text-[#777777] font-medium"></div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1739,7 +1747,9 @@
                     category: 'original',
                     categoryLabel: 'Original 100% Sellado',
                     family: cleanBrand,
-                    badge: p.compared ? 'Mejor Precio' : 'Original 100%'
+                    badge: p.badge || (p.compared ? 'Mejor Precio' : 'Original 100%'),
+                    isBestseller: !!p.isBestseller,
+                    rank: p.rank || 9999
                 };
             });
 
@@ -1944,7 +1954,11 @@
             if (!grid) return;
 
             if (syncInfoEl) {
-                syncInfoEl.innerHTML = `Garantía de autenticidad · Envíos asegurados a toda Colombia`;
+                if (currentOriginalsPage <= 5 && !document.getElementById('search-originales')?.value.trim()) {
+                    syncInfoEl.innerHTML = `⭐ <span class="text-amber-800 font-bold">Top Ventas Oficial</span> · Los 60 perfumes más vendidos de Disfragancias & Disperfumes en Páginas 1 a 5`;
+                } else {
+                    syncInfoEl.innerHTML = `Garantía de autenticidad · Envíos asegurados a toda Colombia`;
+                }
             }
 
             const filtered = getFilteredOriginals();
@@ -1964,8 +1978,13 @@
             }
 
             empty.classList.add('hidden');
+            const qVal = (document.getElementById('search-originales')?.value || '').trim();
             if (indicatorEl) {
-                indicatorEl.textContent = `Página ${currentOriginalsPage} de ${totalPages} · (${totalItems} perfumes originales)`;
+                if (!qVal && currentOriginalsPage <= 5) {
+                    indicatorEl.innerHTML = `<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 font-bold border border-amber-200 text-[11px]">🔥 Top Más Vendidos (Pág. ${currentOriginalsPage} de 5)</span> <span class="text-[#777777]">· ${totalItems} perfumes en total</span>`;
+                } else {
+                    indicatorEl.textContent = `Página ${currentOriginalsPage} de ${totalPages} · (${totalItems} perfumes originales)`;
+                }
             }
 
             const startIndex = (currentOriginalsPage - 1) * ORIGINALS_PER_PAGE;
@@ -2327,7 +2346,8 @@
         // -------------------------------------------------------------
         function renderProductCard(p) {
             let badgeStyle = 'bg-[#FAF9F6] text-[#111111] border-[#EAE8E3]';
-            if (p.category === 'original') badgeStyle = 'bg-[#B08D44]/10 text-[#8E6E28] border-[#B08D44]/25';
+            if (p.isBestseller) badgeStyle = 'bg-gradient-to-r from-amber-600 to-amber-500 text-white font-black border-amber-600 shadow-xs';
+            else if (p.category === 'original') badgeStyle = 'bg-[#B08D44]/10 text-[#8E6E28] border-[#B08D44]/25';
             else if (p.category === 'fragancia') badgeStyle = 'bg-[#111111]/5 text-[#111111] border-[#111111]/15';
             else if (p.category === 'replica') badgeStyle = 'bg-[#111111] text-white border-[#111111]';
 
@@ -2373,7 +2393,9 @@
                 `;
             } else if (p.category === 'original') {
                 priceDisplay = formatCOP(p.price);
-                const supplierInfo = `<span class="text-[10px] text-emerald-600 font-medium block">✓ 100% Original Sellado · Código Batch</span>`;
+                const supplierInfo = p.isBestseller
+                    ? `<span class="text-[10px] text-amber-800 font-semibold block">⭐ Top Bestseller · Disfragancias & Disperfumes</span>`
+                    : `<span class="text-[10px] text-emerald-600 font-medium block">✓ 100% Original Sellado · Código Batch</span>`;
                 selectorHTML = `
                     <div class="mt-3 pt-3 border-t border-[#F0EFEA] text-[11px] text-[#666666] space-y-0.5">
                         <span class="block font-medium text-[#444444]">${p.variant}</span>
@@ -2397,8 +2419,10 @@
                 `;
             }
 
+            const cardHighlight = p.isBestseller ? 'ring-1 ring-amber-400/40 shadow-xs' : '';
+
             return `
-                <article class="product-card-clean group">
+                <article class="product-card-clean group ${cardHighlight}">
                     <div>
                         ${imageBoxHTML}
 

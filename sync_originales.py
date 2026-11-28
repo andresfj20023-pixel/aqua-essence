@@ -369,10 +369,116 @@ def match_and_calculate(df_items, dp_items):
         p for p in final_catalog 
         if p.get('image') and p.get('price', 0) >= 80000 and not is_decant(p.get('name', ''))
     ]
-    valid_catalog.sort(key=lambda x: (x['brand'], x['name']))
+
+    # Priorizar Top 60 Bestsellers en las primeras 5 páginas
+    valid_catalog = sort_with_top_bestsellers(valid_catalog)
     
     print(f"Catálogo final consolidado: {len(valid_catalog)} perfumes originales (100% botellas selladas, 0 decants)")
     return valid_catalog
+
+def sort_with_top_bestsellers(catalog):
+    targets = [
+        ('Bharara King EDP 100 ml', 'Bharara', ['litro']),
+        ('Christian Dior Sauvage Parfum 100 ml', 'Dior', []),
+        ('Good Girl Blush', 'Carolina Herrera', ['bowtastic']),
+        ('Ultra Male', 'Jean Paul Gaultier', []),
+        ('ARMAF CLUB DE NUIT INTENSE EDP 200 ml', 'Armaf', ['set']),
+        ('Invictus Victory Elixir', 'Paco Rabanne', ['set']),
+        ('AFNAN 9 PM', 'Afnan', ['femme', 'set']),
+        ('Lattafa Khamrah', 'Lattafa', ['qahwa']),
+        ('Versace Eros EDT', 'Versace', ['femme']),
+        ('Acqua Di Gio Pour Homme EDT', 'Giorgio Armani', ['set']),
+        ('LATTAFA YARA EDP 100ML', 'Lattafa', ['candy', 'moi', 'tous', 'combo']),
+        ('PACO RABANNE 1 MILLION EDT', 'Paco Rabanne', ['lucky', 'royal', 'elixir', 'privé']),
+        ('Bad Boy Cobalt Elixir', 'Carolina Herrera', []),
+        ('Yves Saint Laurent Libre', 'Yves Saint Laurent', []),
+        ('LATTAFA ASAD', 'Lattafa', ['bourbon', 'zanzibar']),
+        ('Jean Paul Gaultier Le Male Elixir', 'Jean Paul Gaultier', []),
+        ('Rasasi Hawas Atlantis', 'Rasasi', ['combo']),
+        ('AMBER OUD GOLD Edition', 'Al Haramain', []),
+        ('212 VIP Rose Elixir', 'Carolina Herrera', []),
+        ('Stronger With You Parfum', 'Giorgio Armani', []),
+        ('Black Opium EDP', 'Yves Saint Laurent', []),
+        ('Creed Absolu Aventus', 'Creed', []),
+        ('VERSACE BRIGHT CRYSTAL ABSOLUT', 'Versace', []),
+        ('MANCERA CEDRAT BOISE EDP', 'Mancera', []),
+        ('Y EDP Intense', 'Yves Saint Laurent', []),
+        ('La Vie Est Belle EDP', 'Lancome', []),
+        ('ARMAF ODYSSEY MANDARIN SKY', 'Armaf', []),
+        ('Scandal Absolu', 'Jean Paul', []),
+        ('Versace Dylan Blue', 'Versace', ['femme']),
+        ('My Way EDP 90 ml', 'Giorgio Armani', []),
+        ('MYSLF EDP', 'Yves Saint Laurent', []),
+        ('MOSCHINO TOY BOY', 'Moschino', []),
+        ('Olympea Parfum', 'Paco Rabanne', []),
+        ('212 Men NYC EDT 100 ml', 'Carolina Herrera', []),
+        ('Paco Fame EDP', 'Paco Rabanne', []),
+        ('Fahrenheit EDT edt 200 ml', 'Dior', []),
+        ('Althair Exclusif', 'Parfums de Marly', []),
+        ('XJ 1861 Naxos', 'Xerjoff', []),
+        ('MONTBLANC EXPLORER PLATINUM', 'Montblanc', []),
+        ('Light Blue Eau de Parfum', 'Dolce', []),
+        ('MOSCHINO TOY 2 EDP', 'Moschino', ['bubble']),
+        ('Bleu de chanel edt', 'Chanel', []),
+        ('Paco Rabanne Phantom', 'Paco Rabanne', ['emper']),
+        ('Black XS', 'Paco Rabanne', []),
+        ('Rasasi Hawas Ice Freeze', 'Rasasi', ['combo']),
+        ('Dolce & Gabbana Gabbana The One Parfum', 'Dolce', []),
+        ('Very Good Girl EDP 80 ml', 'Carolina Herrera', []),
+        ('CAROLINA HERRERA 212 SEXY', 'Carolina Herrera', []),
+        ('AFNAN SUPREMACY NOT ONLY INTENSE', 'Afnan', []),
+        ('GAME OF SPADES BID', 'Jo Milano', []),
+        ('Lattafa Khamrah Qahwa', 'Lattafa', []),
+        ('Parfums De Marly Delina', 'Parfums de Marly', []),
+        ('Lattafa Asad Bourbon', 'Lattafa', []),
+        ('ARABIANS TONKA EDP 100ml', 'Arabians', []),
+        ('ARMAF CLUB DE NUIT ICONIC', 'Armaf', []),
+        ('ARMAF CLUB DE NUIT UNTOLD', 'Armaf', []),
+        ('Lattafa Fakhar Black Set', 'Lattafa', []),
+        ('VERSACE POUR HOMME', 'Versace', ['oud']),
+        ('Armaf Clud De Nuit Sillage', 'Armaf', []),
+        ('BHARARA ONYX', 'Bharara', [])
+    ]
+
+    def find_item(name_sub, brand_sub='', exclude=None):
+        ex = [x.lower() for x in (exclude or [])]
+        for p in catalog:
+            n = p['name'].lower()
+            b = (p.get('brand') or '').lower()
+            if any(x in n for x in ex):
+                continue
+            if name_sub.lower() in n and (not brand_sub or brand_sub.lower() in b or brand_sub.lower() in n):
+                return p
+        return None
+
+    bestsellers = []
+    used_ids = set()
+    for t in targets:
+        item = find_item(t[0], t[1], t[2])
+        if item and item['id'] not in used_ids:
+            bestsellers.append(item)
+            used_ids.add(item['id'])
+
+    for i, item in enumerate(bestsellers[:60]):
+        page = (i // 12) + 1
+        rank = i + 1
+        if page == 1:
+            badge = "🔥 Más Vendido"
+        elif page == 2:
+            badge = "🔥 Top Ventas"
+        elif page == 3:
+            badge = "⭐ Favorito Viral"
+        elif page == 4:
+            badge = "💎 Bestseller"
+        else:
+            badge = "🔥 Tendencia"
+        item['isBestseller'] = True
+        item['rank'] = rank
+        item['badge'] = badge
+
+    remaining = [p for p in catalog if p['id'] not in used_ids]
+    remaining.sort(key=lambda x: (x.get('brand') or '', x.get('name') or ''))
+    return bestsellers[:60] + remaining
 
 def main():
     start_time = datetime.now()
@@ -403,7 +509,10 @@ def main():
             'variant': p['variant'],
             'price': p['price'],
             'image': p['image'],
-            'compared': p.get('compared', False)
+            'compared': p.get('compared', False),
+            'badge': p.get('badge', 'Original 100%'),
+            'isBestseller': p.get('isBestseller', False),
+            'rank': p.get('rank', 9999)
         }
         for p in catalog
     ]
