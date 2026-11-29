@@ -165,7 +165,9 @@ def fetch_disfragancias():
                         non_decants = [v for v in variants if not is_decant(v.get('title') or '')]
                         if not non_decants:
                             continue
-                        chosen_var = min(non_decants, key=lambda x: float(x.get('price') or 0))
+                        avail_vars = [v for v in non_decants if v.get('available')]
+                        is_in_stock = len(avail_vars) > 0
+                        chosen_var = min(avail_vars if avail_vars else non_decants, key=lambda x: float(x.get('price') or 0))
                         price = int(float(chosen_var.get('price') or 0))
                         if price < 50000:
                             continue
@@ -176,7 +178,8 @@ def fetch_disfragancias():
                             'brand': real_brand,
                             'price': price,
                             'image': img_src,
-                            'variant': '100% Original Sellado · Código Batch'
+                            'variant': '100% Original Sellado · Código Batch',
+                            'in_stock': is_in_stock
                         })
     except Exception as e:
         print(f"Aviso Disfragancias API ({e}). Usando base de datos almacenada de Disfragancias...")
@@ -198,7 +201,8 @@ def fetch_disfragancias():
                         'brand': real_brand,
                         'price': p_df,
                         'image': p.get('image', ''),
-                        'variant': p.get('variant', '100% Original Sellado · Código Batch')
+                        'variant': p.get('variant', '100% Original Sellado · Código Batch'),
+                        'in_stock': p.get('stockDisfragancias', p.get('inStock', True))
                     })
                     
     print(f"Total procesados de Disfragancias (sin decants): {len(products)}")
@@ -262,6 +266,10 @@ def fetch_disperfumes():
                 
         real_brand = detect_brand(name, raw_brand)
         
+        is_in_stock = bool(p.get('is_in_stock', True))
+        if p.get('stock_status') == 'outofstock':
+            is_in_stock = False
+        
         products.append({
             'source': 'Disperfumes',
             'title': name,
@@ -269,7 +277,8 @@ def fetch_disperfumes():
             'brand': real_brand,
             'price': price,
             'image': img_src,
-            'variant': '100% Original Sellado · Código Batch'
+            'variant': '100% Original Sellado · Código Batch',
+            'in_stock': is_in_stock
         })
         
     print(f"Total procesados de Disperfumes (sin decants): {len(products)}")
@@ -307,8 +316,31 @@ def match_and_calculate(df_items, dp_items):
             matched_dp_titles.add(matched_dp['title'])
             p_df = df['price']
             p_dp = matched_dp['price']
-            cheaper_base = min(p_df, p_dp)
-            winner = 'Disperfumes' if p_dp <= p_df else 'Disfragancias'
+            df_in_stock = df.get('in_stock', True)
+            dp_in_stock = matched_dp.get('in_stock', True)
+
+            # REGLA OBLIGATORIA: Tiene que estar agotado en AMBAS para marcarse como Agotado en Aqua Essence
+            if df_in_stock and dp_in_stock:
+                # Ambas páginas tienen stock disponible: elegir el menor precio base
+                winner = 'Disperfumes' if p_dp <= p_df else 'Disfragancias'
+                cheaper_base = min(p_df, p_dp)
+                is_in_stock = True
+            elif df_in_stock and not dp_in_stock:
+                # Disperfumes agotado pero Disfragancias disponible: surtir con Disfragancias
+                winner = 'Disfragancias'
+                cheaper_base = p_df
+                is_in_stock = True
+            elif dp_in_stock and not df_in_stock:
+                # Disfragancias agotado pero Disperfumes disponible: surtir con Disperfumes
+                winner = 'Disperfumes'
+                cheaper_base = p_dp
+                is_in_stock = True
+            else:
+                # Agotado en AMBAS páginas
+                winner = 'Disperfumes' if p_dp <= p_df else 'Disfragancias'
+                cheaper_base = min(p_df, p_dp)
+                is_in_stock = False
+
             winner_item = matched_dp if winner == 'Disperfumes' else df
             
             # Asegurar marca de la casa
@@ -328,11 +360,15 @@ def match_and_calculate(df_items, dp_items):
                 'compared': True,
                 'priceDisfragancias': p_df,
                 'priceDisperfumes': p_dp,
+                'stockDisfragancias': df_in_stock,
+                'stockDisperfumes': dp_in_stock,
+                'inStock': is_in_stock,
                 'image': winner_item['image'] or df['image'] or matched_dp['image']
             })
             counter += 1
         else:
             brand = detect_brand(df['title'], df['brand'])
+            df_in_stock = df.get('in_stock', True)
             final_catalog.append({
                 'id': f'orig-{counter}',
                 'name': df['title'],
@@ -345,6 +381,9 @@ def match_and_calculate(df_items, dp_items):
                 'compared': False,
                 'priceDisfragancias': df['price'],
                 'priceDisperfumes': None,
+                'stockDisfragancias': df_in_stock,
+                'stockDisperfumes': None,
+                'inStock': df_in_stock,
                 'image': df['image']
             })
             counter += 1
@@ -353,6 +392,7 @@ def match_and_calculate(df_items, dp_items):
     for dp in dp_items:
         if dp['title'] not in matched_dp_titles:
             brand = detect_brand(dp['title'], dp['brand'])
+            dp_in_stock = dp.get('in_stock', True)
             final_catalog.append({
                 'id': f'orig-{counter}',
                 'name': dp['title'],
@@ -365,6 +405,9 @@ def match_and_calculate(df_items, dp_items):
                 'compared': False,
                 'priceDisfragancias': None,
                 'priceDisperfumes': dp['price'],
+                'stockDisfragancias': None,
+                'stockDisperfumes': dp_in_stock,
+                'inStock': dp_in_stock,
                 'image': dp['image']
             })
             counter += 1
@@ -519,7 +562,8 @@ def main():
             'compared': p.get('compared', False),
             'badge': p.get('badge', 'Original 100%'),
             'isBestseller': p.get('isBestseller', False),
-            'rank': p.get('rank', 9999)
+            'rank': p.get('rank', 9999),
+            'inStock': p.get('inStock', True)
         }
         for p in catalog
     ]

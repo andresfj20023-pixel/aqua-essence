@@ -1748,6 +1748,7 @@
                     categoryLabel: 'Original 100% Sellado',
                     family: cleanBrand,
                     badge: p.badge || (p.compared ? 'Mejor Precio' : 'Original 100%'),
+                    inStock: p.inStock !== undefined ? p.inStock : true,
                     isBestseller: !!p.isBestseller,
                     rank: p.rank || 9999
                 };
@@ -2461,11 +2462,23 @@
         // TARJETA DE PRODUCTO: CON IMAGEN OFICIAL DE LA LOCIÓN
         // -------------------------------------------------------------
         function renderProductCard(p) {
+            const isOutOfStock = p.inStock === false;
             let badgeStyle = 'bg-[#FAF9F6] text-[#111111] border-[#EAE8E3]';
-            if (p.isBestseller) badgeStyle = 'bg-gradient-to-r from-amber-600 to-amber-500 text-white font-black border-amber-600 shadow-xs';
-            else if (p.category === 'original') badgeStyle = 'bg-[#B08D44]/10 text-[#8E6E28] border-[#B08D44]/25';
-            else if (p.category === 'fragancia') badgeStyle = 'bg-[#111111]/5 text-[#111111] border-[#111111]/15';
-            else if (p.category === 'replica') badgeStyle = 'bg-[#111111] text-white border-[#111111]';
+            if (isOutOfStock) {
+                badgeStyle = 'bg-rose-50 text-rose-700 border-rose-200 font-bold';
+            } else if (p.isBestseller) {
+                badgeStyle = 'bg-gradient-to-r from-amber-600 to-amber-500 text-white font-black border-amber-600 shadow-xs';
+            } else if (p.category === 'original') {
+                badgeStyle = 'bg-[#B08D44]/10 text-[#8E6E28] border-[#B08D44]/25';
+            } else if (p.category === 'fragancia') {
+                badgeStyle = 'bg-[#111111]/5 text-[#111111] border-[#111111]/15';
+            } else if (p.category === 'replica') {
+                badgeStyle = 'bg-[#111111] text-white border-[#111111]';
+            }
+
+            const badgeText = isOutOfStock
+                ? (p.isBestseller ? `${p.badge} · Agotado` : 'Agotado')
+                : p.badge;
 
             let priceDisplay = '';
             let selectorHTML = '';
@@ -2473,12 +2486,16 @@
 
             // Si el producto tiene imagen de loción del catálogo (fragancias oficiales o réplicas 1.1)
             if (p.image) {
+                const stockOverlay = isOutOfStock
+                    ? `<span class="absolute bottom-2.5 right-2.5 text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-rose-600 text-white shadow-xs">Agotado</span>`
+                    : '';
                 imageBoxHTML = `
                     <div class="bottle-img-box">
                         <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.onerror=null; this.src='assets/logo.png';" />
                         <span class="absolute top-2.5 left-2.5 text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/90 backdrop-blur-xs border border-[#E6E4DF] text-[#111111]">
                             ${p.family}
                         </span>
+                        ${stockOverlay}
                     </div>
                 `;
             }
@@ -2509,9 +2526,11 @@
                 `;
             } else if (p.category === 'original') {
                 priceDisplay = formatCOP(p.price);
-                const supplierInfo = p.isBestseller
-                    ? `<span class="text-[10px] text-amber-800 font-semibold block">⭐ Top Bestseller · Disfragancias & Disperfumes</span>`
-                    : `<span class="text-[10px] text-emerald-600 font-medium block">✓ 100% Original Sellado · Código Batch</span>`;
+                const supplierInfo = isOutOfStock
+                    ? `<span class="text-[10px] text-rose-600 font-semibold block">⚠️ Agotado temporalmente en proveedor</span>`
+                    : (p.isBestseller
+                        ? `<span class="text-[10px] text-amber-800 font-semibold block">⭐ Top Bestseller · Disfragancias & Disperfumes</span>`
+                        : `<span class="text-[10px] text-emerald-600 font-medium block">✓ 100% Original Sellado · Código Batch</span>`);
                 const variantText = (p.variant && !p.variant.includes('100% Original Sellado'))
                     ? `<span class="block font-medium text-[#444444]">${p.variant}</span>`
                     : '';
@@ -2547,7 +2566,7 @@
 
                         <div class="flex items-center justify-between gap-2 mb-1.5">
                             <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border ${badgeStyle}">
-                                ${p.badge}
+                                ${badgeText}
                             </span>
                             <span class="text-[10px] font-semibold uppercase tracking-wider text-[#888888] truncate">${p.brand || p.family}</span>
                         </div>
@@ -2562,13 +2581,21 @@
                     <div class="mt-4 pt-3 border-t border-[#F0EFEA] flex items-center justify-between gap-2">
                         <div>
                             <span class="text-[10px] uppercase tracking-wider text-[#888888] block">Precio</span>
-                            <span class="text-sm font-bold text-[#111111]">${priceDisplay}</span>
+                            <span class="text-sm font-bold ${isOutOfStock ? 'text-[#888888] line-through' : 'text-[#111111]'}">${priceDisplay}</span>
                         </div>
-                        <button type="button" onclick="addToCart('${p.id}')"
-                            class="px-3.5 py-2 rounded-xl bg-[#111111] hover:bg-[#333333] text-white text-xs font-semibold transition flex items-center gap-1.5 shadow-xs"
-                            title="Agregar a la bolsa">
-                            <span>+ Agregar</span>
-                        </button>
+                        ${isOutOfStock ? `
+                            <button type="button" disabled
+                                class="px-3.5 py-2 rounded-xl bg-[#F0EFEA] text-[#999999] text-xs font-semibold cursor-not-allowed flex items-center gap-1 shadow-none"
+                                title="Perfume agotado en bodega">
+                                <span>Agotado</span>
+                            </button>
+                        ` : `
+                            <button type="button" onclick="addToCart('${p.id}')"
+                                class="px-3.5 py-2 rounded-xl bg-[#111111] hover:bg-[#333333] text-white text-xs font-semibold transition flex items-center gap-1.5 shadow-xs"
+                                title="Agregar a la bolsa">
+                                <span>+ Agregar</span>
+                            </button>
+                        `}
                     </div>
                 </article>
             `;
@@ -2596,6 +2623,10 @@
         function addToCart(id) {
             const p = findProduct(id);
             if (!p) return;
+            if (p.inStock === false) {
+                showToast('Este perfume se encuentra agotado actualmente.');
+                return;
+            }
 
             let variant = p.variant || '100 ml';
             let price = p.price;
@@ -3612,6 +3643,16 @@
         // -------------------------------------------------------------
         function checkoutWhatsApp() {
             if (cart.length === 0) return;
+
+            // VALIDACIÓN: Verificar que ningún producto en el carrito esté agotado
+            const outOfStockItem = cart.find(item => {
+                const p = findProduct(item.productId);
+                return p && p.inStock === false;
+            });
+            if (outOfStockItem) {
+                showToast(`"${outOfStockItem.name}" se encuentra agotado actualmente. Retíralo para continuar.`);
+                return;
+            }
 
             // VALIDACIÓN: El cliente debe iniciar sesión o registrarse antes de realizar el pedido
             if (!currentUser) {
