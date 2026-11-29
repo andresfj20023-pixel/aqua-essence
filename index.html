@@ -1850,7 +1850,7 @@
 
             // Buscar simultáneamente en las 3 opciones del catálogo
             const origMatches = ALL_ORIGINALS.filter(p => matchSearchQuery(q, p.brand, p.name, p.family, p.variant));
-            const repMatches = ALL_REPLICAS.filter(p => matchSearchQuery(q, p.brand, p.name, p.family, p.variant));
+            const repMatches = ALL_REPLICAS.filter(p => matchSearchQuery(q, p.brand, p.name, p.family, p.variant, p.categoryLabel, p.badge, p.matchedFragrance, 'replica réplica 1.1'));
             const fragMatches = ALL_FRAGRANCES.filter(p => matchSearchQuery(q, p.name, p.family, p.brand || '', p.notes || ''));
 
             let matches = [];
@@ -1882,13 +1882,51 @@
             const limit = 48;
             let cardsHTML = matches.slice(0, limit).map(p => renderProductCard(p)).join('');
             if (matches.length > limit) {
-                cardsHTML += `
-                    <div class="col-span-full text-center py-6">
-                        <p class="text-xs text-[#777777] mb-2">Mostrando los primeros ${limit} de ${matches.length} perfumes encontrados.</p>
-                        <button type="button" onclick="navigate('originales'); document.getElementById('search-originales').value='${q}'; onOriginalsSearch();"
+                let actionBtnHTML = '';
+                if (currentDestacadasFilter === 'replica') {
+                    actionBtnHTML = `
+                        <button type="button" onclick="navigate('replicas'); const inp = document.getElementById('search-replicas'); if(inp){ inp.value='${q}'; } onReplicasSearch();"
+                            class="px-5 py-2.5 rounded-full bg-[#111111] text-white text-xs font-semibold hover:bg-[#333333] transition cursor-pointer">
+                            Ver todas las Réplicas 1.1 (${repMatches.length}) →
+                        </button>
+                    `;
+                } else if (currentDestacadasFilter === 'fragancia') {
+                    actionBtnHTML = `
+                        <button type="button" onclick="navigate('fragancias'); const inp = document.getElementById('search-input'); if(inp){ inp.value='${q}'; } onFragSearch();"
+                            class="px-5 py-2.5 rounded-full bg-[#111111] text-white text-xs font-semibold hover:bg-[#333333] transition cursor-pointer">
+                            Ver todas las Fragancias (${fragMatches.length}) →
+                        </button>
+                    `;
+                } else if (currentDestacadasFilter === 'original') {
+                    actionBtnHTML = `
+                        <button type="button" onclick="navigate('originales'); const inp = document.getElementById('search-originales'); if(inp){ inp.value='${q}'; } onOriginalsSearch();"
                             class="px-5 py-2.5 rounded-full bg-[#111111] text-white text-xs font-semibold hover:bg-[#333333] transition cursor-pointer">
                             Ver todos en Perfumes Originales (${origMatches.length}) →
                         </button>
+                    `;
+                } else {
+                    actionBtnHTML = `
+                        <div class="flex flex-wrap items-center justify-center gap-2">
+                            <button type="button" onclick="navigate('originales'); const inp = document.getElementById('search-originales'); if(inp){ inp.value='${q}'; } onOriginalsSearch();"
+                                class="px-4 py-2 rounded-full bg-[#FAF9F6] border border-[#E6E4DF] text-[#111111] text-xs font-semibold hover:bg-[#111111] hover:text-white transition cursor-pointer">
+                                Ver Originales (${origMatches.length}) →
+                            </button>
+                            <button type="button" onclick="navigate('replicas'); const inp = document.getElementById('search-replicas'); if(inp){ inp.value='${q}'; } onReplicasSearch();"
+                                class="px-4 py-2 rounded-full bg-[#FAF9F6] border border-[#E6E4DF] text-[#111111] text-xs font-semibold hover:bg-[#111111] hover:text-white transition cursor-pointer">
+                                Ver Réplicas 1.1 (${repMatches.length}) →
+                            </button>
+                            <button type="button" onclick="navigate('fragancias'); const inp = document.getElementById('search-input'); if(inp){ inp.value='${q}'; } onFragSearch();"
+                                class="px-4 py-2 rounded-full bg-[#FAF9F6] border border-[#E6E4DF] text-[#111111] text-xs font-semibold hover:bg-[#111111] hover:text-white transition cursor-pointer">
+                                Ver Fragancias (${fragMatches.length}) →
+                            </button>
+                        </div>
+                    `;
+                }
+
+                cardsHTML += `
+                    <div class="col-span-full text-center py-6 space-y-2">
+                        <p class="text-xs text-[#777777]">Mostrando los primeros ${limit} de ${matches.length} perfumes encontrados.</p>
+                        ${actionBtnHTML}
                     </div>
                 `;
             }
@@ -1899,14 +1937,18 @@
             const grid = document.getElementById('featured-products-grid');
             if (!grid) return;
             const featuredList = [
-                ALL_FRAGRANCES[0],   // Odyssey Mandarine Sky
-                ALL_ORIGINALS[0],    // Original validado
-                ALL_FRAGRANCES[4],   // Club De Nuit Intense
-                ALL_ORIGINALS[1],    // Original validado
-                ALL_FRAGRANCES[10],  // Le Male JPG / Explorer
-                ALL_ORIGINALS[2],    // Original validado
-                (ALL_REPLICAS[0] || REPLICA_PRODUCTS[0]), // Réplica 1.1
-                ALL_ORIGINALS[4]     // Original validado
+                ALL_ORIGINALS[0],                              // Bharara King EDP
+                ALL_FRAGRANCES[0],                             // Odyssey Mandarine Sky
+                (ALL_REPLICAS.find(p => p.name.includes('Yara') || p.name.includes('9PM')) || ALL_REPLICAS[0]), // Réplica 1.1 destacada
+                ALL_ORIGINALS[1],                              // Christian Dior Sauvage Parfum
+                ALL_FRAGRANCES[4],                             // Club De Nuit Intense
+                (ALL_REPLICAS.find(p => p.name.includes('Aventus') || p.name.includes('Stronger')) || ALL_REPLICAS[1]), // Réplica 1.1 destacada
+                ALL_ORIGINALS[2],                              // Good Girl Blush Crystal
+                ALL_FRAGRANCES[10],                            // JPG Le Male
+                (ALL_REPLICAS.find(p => p.name.includes('Bleu') || p.name.includes('Eros')) || ALL_REPLICAS[2]), // Réplica 1.1 destacada
+                ALL_ORIGINALS[3],                              // Ultra Male
+                ALL_ORIGINALS[4],                              // Armaf Club De Nuit
+                (ALL_REPLICAS[3] || ALL_REPLICAS[0])           // Réplica 1.1
             ].filter(Boolean);
             grid.innerHTML = featuredList.map(p => renderProductCard(p)).join('');
         }
@@ -1948,7 +1990,10 @@
             'victor': ['viktor', 'victor'],
             'viktor': ['victor', 'viktor'],
             'dg': ['dolce gabbana', 'dg'],
-            'd&g': ['dolce gabbana', 'dg']
+            'd&g': ['dolce gabbana', 'dg'],
+            'replica': ['replica', 'replicas', '1.1', '1 1'],
+            'replicas': ['replica', 'replicas', '1.1', '1 1'],
+            '1.1': ['1.1', '1 1', 'replica', 'replicas']
         };
 
         function decodeHTMLEntities(str) {
@@ -2147,7 +2192,7 @@
         function getFilteredReplicas() {
             const q = document.getElementById('search-replicas')?.value || '';
             if (!q.trim()) return ALL_REPLICAS;
-            return ALL_REPLICAS.filter(p => matchSearchQuery(q, p.brand, p.name, p.family, p.variant));
+            return ALL_REPLICAS.filter(p => matchSearchQuery(q, p.brand, p.name, p.family, p.variant, p.categoryLabel, p.badge, p.matchedFragrance, 'replica réplica 1.1'));
         }
 
         function renderReplicas(scrollToTop = false) {
@@ -2430,7 +2475,7 @@
             if (p.image) {
                 imageBoxHTML = `
                     <div class="bottle-img-box">
-                        <img src="${p.image}" alt="${p.name}" loading="lazy" />
+                        <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.onerror=null; this.src='assets/logo.png';" />
                         <span class="absolute top-2.5 left-2.5 text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/90 backdrop-blur-xs border border-[#E6E4DF] text-[#111111]">
                             ${p.family}
                         </span>
@@ -2467,9 +2512,12 @@
                 const supplierInfo = p.isBestseller
                     ? `<span class="text-[10px] text-amber-800 font-semibold block">⭐ Top Bestseller · Disfragancias & Disperfumes</span>`
                     : `<span class="text-[10px] text-emerald-600 font-medium block">✓ 100% Original Sellado · Código Batch</span>`;
+                const variantText = (p.variant && !p.variant.includes('100% Original Sellado'))
+                    ? `<span class="block font-medium text-[#444444]">${p.variant}</span>`
+                    : '';
                 selectorHTML = `
                     <div class="mt-3 pt-3 border-t border-[#F0EFEA] text-[11px] text-[#666666] space-y-0.5">
-                        <span class="block font-medium text-[#444444]">${p.variant}</span>
+                        ${variantText}
                         ${supplierInfo}
                     </div>
                 `;
