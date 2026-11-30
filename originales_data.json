@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "30/11/2026 12:45 AM",
+    "lastUpdated": "30/11/2026 03:56 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -2666,9 +2666,9 @@
       "compared": false,
       "priceDisfragancias": 1341000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/amouagedecision_1.jpg?v=1784598528"
     },
     {
