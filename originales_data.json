@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "30/11/2026 03:53 PM",
+    "lastUpdated": "30/11/2026 06:55 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -22012,9 +22012,9 @@
       "compared": false,
       "priceDisfragancias": 441000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LoeweAguaDrop_2.jpg?v=1787845533"
     },
     {
