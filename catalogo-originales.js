@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 01/12/2026 07:45 PM
+// Actualizado: 01/12/2026 10:32 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -6277,8 +6277,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Burberry Hero Parfum Intense",
     "brand": "Burberry",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 490000,
-    "basePrice": 430000,
+    "price": 610000,
+    "basePrice": 550000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/BurberryHeroParfumIntense.png?v=1781278033",
     "compared": false,
@@ -30847,8 +30847,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Yves Saint Laurent Y Le Parfum 100 mililitros",
     "brand": "Yves Saint Laurent",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 750000,
-    "basePrice": 690000,
+    "price": 650000,
+    "basePrice": 590000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Yves-saint-laurent-y-le-parfum-2.webp",
     "compared": false,
