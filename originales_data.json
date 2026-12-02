@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "02/12/2026 01:48 PM",
+    "lastUpdated": "02/12/2026 04:54 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -7971,8 +7971,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 150000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/02/CALVIN-KLEIN-CK-ONE-SHOCK-FOR-HIR.jpg"
     },
     {
@@ -8107,8 +8107,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 170000,
       "stockDisfragancias": null,
-      "stockDisperfumes": false,
-      "inStock": false,
+      "stockDisperfumes": true,
+      "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/CALVIN-KLEIN-CK-ONE-EDT-HOMBRE-3.jpg"
     },
     {
@@ -12526,9 +12526,9 @@
       "compared": false,
       "priceDisfragancias": 230000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_e1c24ded-9115-45c8-899c-2bbe3b98e901.jpg?v=1771384507"
     },
     {
@@ -24181,13 +24181,13 @@
       "name": "Mancera Gold Intensive Aoud Tester",
       "brand": "Mancera",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 299000,
-      "price": 359000,
+      "basePrice": 570000,
+      "price": 630000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 299000,
+      "priceDisperfumes": 570000,
       "stockDisfragancias": null,
       "stockDisperfumes": false,
       "inStock": false,
@@ -26323,16 +26323,16 @@
       "name": "MOSCHINO TOY 2 PEARL EDP 100ML",
       "brand": "Moschino",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 199900,
-      "price": 259900,
+      "basePrice": 270000,
+      "price": 330000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 199900,
+      "priceDisperfumes": 270000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/11/pearl.jpg"
     },
     {

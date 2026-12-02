@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 02/12/2026 01:48 PM
+// Actualizado: 02/12/2026 04:54 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -6870,7 +6870,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1763",
@@ -6990,7 +6990,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1405",
@@ -10890,7 +10890,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-446",
@@ -21172,8 +21172,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Mancera Gold Intensive Aoud Tester",
     "brand": "Mancera",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 359000,
-    "basePrice": 299000,
+    "price": 630000,
+    "basePrice": 570000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2026/09/dark-375x500.11163.avif",
     "compared": false,
@@ -23062,15 +23062,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "MOSCHINO TOY 2 PEARL EDP 100ML",
     "brand": "Moschino",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 259900,
-    "basePrice": 199900,
+    "price": 330000,
+    "basePrice": 270000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2024/11/pearl.jpg",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1692",
