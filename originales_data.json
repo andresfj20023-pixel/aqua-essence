@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "02/12/2026 11:07 AM",
+    "lastUpdated": "02/12/2026 01:48 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -11489,9 +11489,9 @@
       "compared": false,
       "priceDisfragancias": 1290000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Dolce_Gabbana_Velvet_Zafferano.jpg?v=1785447886"
     },
     {
@@ -33589,9 +33589,9 @@
       "compared": false,
       "priceDisfragancias": 1190000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/AtelierVersacejasminausoleil.jpg?v=1788275598"
     },
     {
@@ -33623,9 +33623,9 @@
       "compared": false,
       "priceDisfragancias": 1190000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/AtelierVersacesaffronroyal.jpg?v=1788268693"
     },
     {
