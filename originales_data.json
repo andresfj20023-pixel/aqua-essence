@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "02/12/2026 04:54 PM",
+    "lastUpdated": "02/12/2026 07:45 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -3023,9 +3023,9 @@
       "compared": false,
       "priceDisfragancias": 140000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Set_de_regalo_blue_seduction.jpg?v=1788789588"
     },
     {
@@ -9279,9 +9279,9 @@
       "compared": false,
       "priceDisfragancias": 450000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/CHSET.png?v=1758983302"
     },
     {
@@ -15042,9 +15042,9 @@
       "compared": false,
       "priceDisfragancias": 530000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/GivenchyL_interditelixir.jpg?v=1791734769"
     },
     {
@@ -22386,9 +22386,9 @@
       "compared": false,
       "priceDisfragancias": 979000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/lorenzopazzagliatropikalyskarma.jpg?v=1790395587"
     },
     {
@@ -35561,9 +35561,9 @@
       "compared": false,
       "priceDisfragancias": 340000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LattafaArtOfUniversesetderegalo.jpg?v=1760934967"
     },
     {
