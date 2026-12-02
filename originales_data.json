@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "02/12/2026 01:34 AM",
+    "lastUpdated": "02/12/2026 04:56 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -8107,8 +8107,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 170000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/CALVIN-KLEIN-CK-ONE-EDT-HOMBRE-3.jpg"
     },
     {
@@ -24189,8 +24189,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 299000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2026/09/dark-375x500.11163.avif"
     },
     {
