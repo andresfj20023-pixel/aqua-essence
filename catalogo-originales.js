@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 03/12/2026 07:40 PM
+// Actualizado: 03/12/2026 10:32 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -10680,7 +10680,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1544",
@@ -30847,8 +30847,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Yves Saint Laurent Y Le Parfum 100 mililitros",
     "brand": "Yves Saint Laurent",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 650000,
-    "basePrice": 590000,
+    "price": 559800,
+    "basePrice": 499800,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Yves-saint-laurent-y-le-parfum-2.webp",
     "compared": false,

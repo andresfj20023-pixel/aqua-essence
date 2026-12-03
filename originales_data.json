@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "03/12/2026 07:40 PM",
+    "lastUpdated": "03/12/2026 10:32 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -12288,9 +12288,9 @@
       "compared": false,
       "priceDisfragancias": 399000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Edenundomingoconsol_1.jpg?v=1796092276"
     },
     {
@@ -35146,13 +35146,13 @@
       "name": "Yves Saint Laurent Y Le Parfum 100 mililitros",
       "brand": "Yves Saint Laurent",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 590000,
-      "price": 650000,
+      "basePrice": 499800,
+      "price": 559800,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 590000,
+      "priceDisperfumes": 499800,
       "stockDisfragancias": null,
       "stockDisperfumes": true,
       "inStock": true,
