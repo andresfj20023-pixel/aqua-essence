@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "02/12/2026 10:37 PM",
+    "lastUpdated": "03/12/2026 01:54 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -8422,13 +8422,13 @@
       "name": "CAROLINA HERRERA 212 VIP 100 Ml",
       "brand": "Carolina Herrera",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 299800,
-      "price": 359800,
+      "basePrice": 360000,
+      "price": 420000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 299800,
+      "priceDisperfumes": 360000,
       "stockDisfragancias": null,
       "stockDisperfumes": true,
       "inStock": true,
@@ -13869,9 +13869,9 @@
       "compared": false,
       "priceDisfragancias": 320000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/French_Avenue_Vulcan_Black_Friday_COLOMBIA.jpg?v=1768316807"
     },
     {
@@ -14906,9 +14906,9 @@
       "compared": false,
       "priceDisfragancias": 490000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Givenchy_gentleman_society_sport_2.png?v=1774898455"
     },
     {
@@ -35544,9 +35544,9 @@
       "compared": false,
       "priceDisfragancias": 261000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LattafaAnghamSecondSong_2.png?v=1774929789"
     },
     {

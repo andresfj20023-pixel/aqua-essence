@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 02/12/2026 10:37 PM
+// Actualizado: 03/12/2026 01:54 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -7267,8 +7267,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "CAROLINA HERRERA 212 VIP 100 Ml",
     "brand": "Carolina Herrera",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 359800,
-    "basePrice": 299800,
+    "price": 420000,
+    "basePrice": 360000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2024/02/CAROLINA-HERRERA-212-VIP.jpg",
     "compared": false,
@@ -12075,7 +12075,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-581",
@@ -12990,7 +12990,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1032",
@@ -31200,7 +31200,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-848",
