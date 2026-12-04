@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "04/12/2026 03:53 PM",
+    "lastUpdated": "04/12/2026 06:53 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -11210,17 +11210,17 @@
       "name": "Dolce & Gabbana My devotion",
       "brand": "Dolce & Gabanna",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 199800,
-      "price": 259800,
+      "basePrice": 490000,
+      "price": 550000,
       "margin": 60000,
-      "supplier": "Disperfumes",
+      "supplier": "Disfragancias",
       "compared": true,
       "priceDisfragancias": 490000,
       "priceDisperfumes": 199800,
       "stockDisfragancias": true,
-      "stockDisperfumes": true,
+      "stockDisperfumes": false,
       "inStock": true,
-      "image": "https://disperfumes.com/wp-content/uploads/2025/07/Dolcegabbanadevotionpourhomme.webp"
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_ddaf79f0-d4aa-4f11-a551-3f5424cce5b1.jpg?v=1774096530"
     },
     {
       "id": "orig-138",
@@ -11558,8 +11558,8 @@
       "priceDisfragancias": 290000,
       "priceDisperfumes": 199800,
       "stockDisfragancias": false,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/07/Dolcegabbanadevotionpourhomme.webp"
     },
     {
@@ -22948,8 +22948,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 130000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/01/MAISON-ALHAMBRA-FABULO-INTENSE.jpg"
     },
     {

@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 04/12/2026 03:53 PM
+// Actualizado: 04/12/2026 06:53 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -9727,10 +9727,10 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Dolce & Gabbana My devotion",
     "brand": "Dolce & Gabanna",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 259800,
-    "basePrice": 199800,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2025/07/Dolcegabbanadevotionpourhomme.webp",
+    "price": 550000,
+    "basePrice": 490000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_ddaf79f0-d4aa-4f11-a551-3f5424cce5b1.jpg?v=1774096530",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,
@@ -10035,7 +10035,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-781",
@@ -20085,7 +20085,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1920",
