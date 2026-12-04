@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 04/12/2026 06:53 PM
+// Actualizado: 04/12/2026 09:44 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -23032,8 +23032,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "MOSCHINO I LOVE LOVE DE MOSCHINO",
     "brand": "Moschino",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 239900,
-    "basePrice": 179900,
+    "price": 230000,
+    "basePrice": 170000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2024/02/MOSCHINO-I-LOVE-LOVE-DE-MOSCHINO.jpg",
     "compared": false,
@@ -23092,15 +23092,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "MOSCHINO TOY BOY EDP 100ML",
     "brand": "Moschino",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 259900,
-    "basePrice": 199900,
+    "price": 380000,
+    "basePrice": 320000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2023/09/MOSCHINO-TOY-BOY.jpg",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-2118",
