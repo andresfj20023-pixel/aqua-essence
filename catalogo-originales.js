@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 03/12/2026 10:32 PM
+// Actualizado: 04/12/2026 01:56 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -21885,7 +21885,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1583",
@@ -26935,7 +26935,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "price": 329000,
     "basePrice": 269000,
     "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Rayhaan_Italia_1.jpg?v=1769051743",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Rayhaan_Italia_6707ded4-5318-4246-b62f-7c21786aea02.jpg?v=1796343210",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,
@@ -28387,8 +28387,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Tommy Hilfiger Tommy Girl forever",
     "brand": "Tommy Hilfiger",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 180000,
-    "basePrice": 120000,
+    "price": 210000,
+    "basePrice": 150000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/05/Tommy-hilfiger-dama-2.webp",
     "compared": true,

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "03/12/2026 10:32 PM",
+    "lastUpdated": "04/12/2026 01:56 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -24988,8 +24988,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 150000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2026/02/milestoneperfumestheinmencity.webp"
     },
     {
@@ -30719,7 +30719,7 @@
       "stockDisfragancias": true,
       "stockDisperfumes": false,
       "inStock": true,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Rayhaan_Italia_1.jpg?v=1769051743"
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Rayhaan_Italia_6707ded4-5318-4246-b62f-7c21786aea02.jpg?v=1796343210"
     },
     {
       "id": "orig-510",
@@ -32330,7 +32330,7 @@
       "supplier": "Disfragancias",
       "compared": true,
       "priceDisfragancias": 80000,
-      "priceDisperfumes": 120000,
+      "priceDisperfumes": 150000,
       "stockDisfragancias": true,
       "stockDisperfumes": true,
       "inStock": true,
@@ -32358,13 +32358,13 @@
       "name": "Tommy Hilfiger Tommy Girl forever",
       "brand": "Tommy Hilfiger",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 120000,
-      "price": 180000,
+      "basePrice": 150000,
+      "price": 210000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": true,
       "priceDisfragancias": 220000,
-      "priceDisperfumes": 120000,
+      "priceDisperfumes": 150000,
       "stockDisfragancias": true,
       "stockDisperfumes": true,
       "inStock": true,
