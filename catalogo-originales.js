@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 05/12/2026 03:51 AM
+// Actualizado: 05/12/2026 06:54 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -26500,7 +26500,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "price": 380000,
     "basePrice": 320000,
     "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_9dbaafe5-9950-491f-bbca-d4e7d0ec0d83.jpg?v=1758734454",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Rasasi_Hawas_Kobra.jpg?v=1796443632",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,
@@ -26875,7 +26875,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "price": 350000,
     "basePrice": 290000,
     "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Rayhaandivine.png?v=1776442949",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Rayhaan_Divine_a622e117-01ef-4100-a39c-3866edc3527b.jpg?v=1796442776",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
