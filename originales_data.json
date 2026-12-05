@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "05/12/2026 06:40 PM",
+    "lastUpdated": "05/12/2026 09:38 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -734,12 +734,12 @@
       "name": "Parfums de Marly Althair Exclusif",
       "brand": "Parfums De Marly",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 1690000,
-      "price": 1750000,
+      "basePrice": 1590000,
+      "price": 1650000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 1690000,
+      "priceDisfragancias": 1590000,
       "priceDisperfumes": null,
       "stockDisfragancias": true,
       "stockDisperfumes": null,
@@ -3261,9 +3261,9 @@
       "compared": false,
       "priceDisfragancias": 295000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_ba87421f-4a23-4984-9c09-90ee181ae817.jpg?v=1772794102"
     },
     {
@@ -4063,7 +4063,7 @@
       "stockDisfragancias": true,
       "stockDisperfumes": false,
       "inStock": true,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/ArmafDUNESCAPE.jpg?v=1778694509"
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Armaf_Dunescape_2.jpg?v=1796497580"
     },
     {
       "id": "orig-1133",
@@ -6416,13 +6416,13 @@
       "name": "Bharara Viking Kashmir",
       "brand": "Bharara",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 330000,
-      "price": 390000,
+      "basePrice": 470000,
+      "price": 530000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 330000,
+      "priceDisperfumes": 470000,
       "stockDisfragancias": null,
       "stockDisperfumes": true,
       "inStock": true,
@@ -6562,7 +6562,7 @@
       "stockDisfragancias": true,
       "stockDisperfumes": null,
       "inStock": true,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_b6238157-6dc1-4938-92a6-c75b45481a7d.jpg?v=1761677217"
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Mast_Perfume_Rome_Extradose_For_Men_By_Bharara.jpg?v=1796500077"
     },
     {
       "id": "orig-201",
@@ -9211,9 +9211,9 @@
       "compared": false,
       "priceDisfragancias": 590000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/carolina_herrera_very_good_girl_set_de_regalo.png?v=1787613499"
     },
     {
@@ -10486,9 +10486,9 @@
       "compared": false,
       "priceDisfragancias": 790000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/DiorSauvageExtrait.jpg?v=1787099744"
     },
     {
@@ -14600,9 +14600,9 @@
       "compared": false,
       "priceDisfragancias": 750000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/GiorgioArmaniIWill.jpg?v=1791734365"
     },
     {
@@ -23297,16 +23297,16 @@
       "name": "Maison Crivelli Hibiscus Mahajád",
       "brand": "Maison Crivelli",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 1390000,
-      "price": 1450000,
+      "basePrice": 2190000,
+      "price": 2250000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 1390000,
+      "priceDisfragancias": 2190000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/MaisonCrivelliHibiscusMahajad.png?v=1776222733"
     },
     {
@@ -35034,9 +35034,9 @@
       "compared": false,
       "priceDisfragancias": 650000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/MYSLFEaudeToiletteIntense.png?v=1781296910"
     },
     {

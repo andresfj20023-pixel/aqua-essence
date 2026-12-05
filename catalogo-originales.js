@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 05/12/2026 06:40 PM
+// Actualizado: 05/12/2026 09:38 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -547,8 +547,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Parfums de Marly Althair Exclusif",
     "brand": "Parfums De Marly",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 1750000,
-    "basePrice": 1690000,
+    "price": 1650000,
+    "basePrice": 1590000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Parfumsdemarlyalthairexclusiff.jpg?v=1794146846",
     "compared": false,
@@ -2715,7 +2715,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1076",
@@ -3415,7 +3415,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "price": 309000,
     "basePrice": 249000,
     "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/ArmafDUNESCAPE.jpg?v=1778694509",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Armaf_Dunescape_2.jpg?v=1796497580",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,
@@ -5497,8 +5497,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Bharara Viking Kashmir",
     "brand": "Bharara",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 390000,
-    "basePrice": 330000,
+    "price": 530000,
+    "basePrice": 470000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Bharara-viking-kashmir.webp",
     "compared": false,
@@ -5620,7 +5620,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "price": 289000,
     "basePrice": 229000,
     "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_b6238157-6dc1-4938-92a6-c75b45481a7d.jpg?v=1761677217",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Mast_Perfume_Rome_Extradose_For_Men_By_Bharara.jpg?v=1796500077",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
@@ -7965,7 +7965,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1151",
@@ -9090,7 +9090,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-153",
@@ -12720,7 +12720,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1024",
@@ -20392,15 +20392,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Maison Crivelli Hibiscus Mahajád",
     "brand": "Maison Crivelli",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 1450000,
-    "basePrice": 1390000,
+    "price": 2250000,
+    "basePrice": 2190000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/MaisonCrivelliHibiscusMahajad.png?v=1776222733",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-198",
@@ -30750,7 +30750,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-870",
