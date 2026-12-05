@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 04/12/2026 09:44 PM
+// Actualizado: 05/12/2026 12:58 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -2737,15 +2737,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Arabiyat Prestige Marwa Extrait",
     "brand": "Arabiyat Prestige",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 350000,
-    "basePrice": 290000,
-    "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/MargielaReplicaAfternoonDelight_9f118280-09a9-419b-a0cb-ea8f6e5898fb.jpg?v=1795181742",
+    "price": 320000,
+    "basePrice": 260000,
+    "supplier": "Disperfumes",
+    "image": "https://disperfumes.com/wp-content/uploads/2025/09/1_8e59bc39-4048-4149-ba09-5bcf83586ae3.webp",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-898",
@@ -3210,7 +3210,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-186",
@@ -25305,7 +25305,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1092",

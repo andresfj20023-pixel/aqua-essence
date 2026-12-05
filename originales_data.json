@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "04/12/2026 09:44 PM",
+    "lastUpdated": "05/12/2026 12:58 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -3288,17 +3288,17 @@
       "name": "Arabiyat Prestige Marwa Extrait",
       "brand": "Arabiyat Prestige",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 290000,
-      "price": 350000,
+      "basePrice": 260000,
+      "price": 320000,
       "margin": 60000,
-      "supplier": "Disfragancias",
+      "supplier": "Disperfumes",
       "compared": true,
       "priceDisfragancias": 290000,
       "priceDisperfumes": 260000,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": false,
-      "inStock": true,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/MargielaReplicaAfternoonDelight_9f118280-09a9-419b-a0cb-ea8f6e5898fb.jpg?v=1795181742"
+      "inStock": false,
+      "image": "https://disperfumes.com/wp-content/uploads/2025/09/1_8e59bc39-4048-4149-ba09-5bcf83586ae3.webp"
     },
     {
       "id": "orig-898",
@@ -3823,8 +3823,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 170000,
       "stockDisfragancias": null,
-      "stockDisperfumes": false,
-      "inStock": false,
+      "stockDisperfumes": true,
+      "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/ARMAF-CLUB-DE-NUIT-INTENSE-EDT-HOMBRE-2.jpg"
     },
     {
@@ -28863,9 +28863,9 @@
       "compared": false,
       "priceDisfragancias": 359000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/RabanneOneMillionBlack.jpg?v=1787945304"
     },
     {
