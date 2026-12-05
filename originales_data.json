@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "05/12/2026 12:58 AM",
+    "lastUpdated": "05/12/2026 03:51 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -24393,8 +24393,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 299000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2026/09/Mancera_Wild_Candy.webp"
     },
     {
@@ -27096,8 +27096,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 140000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/01/Obsession-2.webp"
     },
     {
