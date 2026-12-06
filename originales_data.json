@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "06/12/2026 03:37 PM",
+    "lastUpdated": "06/12/2026 06:36 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -20373,16 +20373,16 @@
       "name": "LATTAFA BADE’E AL OUD HONOR & GLORY",
       "brand": "Lattafa",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 149800,
-      "price": 209800,
+      "basePrice": 290000,
+      "price": 350000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 149800,
+      "priceDisperfumes": 290000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/01/LATTAFA-BADEE-AL-OUD-HONOR-GLORY.jpg"
     },
     {

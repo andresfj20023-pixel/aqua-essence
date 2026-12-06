@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 06/12/2026 03:37 PM
+// Actualizado: 06/12/2026 06:36 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -17812,15 +17812,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "LATTAFA BADE’E AL OUD HONOR & GLORY",
     "brand": "Lattafa",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 209800,
-    "basePrice": 149800,
+    "price": 350000,
+    "basePrice": 290000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2024/01/LATTAFA-BADEE-AL-OUD-HONOR-GLORY.jpg",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1903",
