@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 06/12/2026 03:49 AM
+// Actualizado: 06/12/2026 06:53 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -4785,7 +4785,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-571",
@@ -7882,8 +7882,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Carolina Herrera La Bomba Intensa",
     "brand": "Carolina Herrera",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 710000,
-    "basePrice": 650000,
+    "price": 659000,
+    "basePrice": 599000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/CarolinaHerreraLabombaintensa.jpg?v=1788619279",
     "compared": false,
@@ -15502,10 +15502,10 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Jean Paul Gaultier Le Beau Narcisse",
     "brand": "Jean Paul Gaultier",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 530000,
-    "basePrice": 470000,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2026/11/Jeanpaulgaultierlebeaunarcisse_2.webp",
+    "price": 450000,
+    "basePrice": 390000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Jeanpaulgaultierlebeaunarcisse_2.jpg?v=1786038076",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,

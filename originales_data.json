@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "06/12/2026 03:49 AM",
+    "lastUpdated": "06/12/2026 06:53 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -5607,9 +5607,9 @@
       "compared": false,
       "priceDisfragancias": 150000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Benetton_United_Dreams_Live_Free_Set_de_Regalo.jpg?v=1780784409"
     },
     {
@@ -9119,12 +9119,12 @@
       "name": "Carolina Herrera La Bomba Intensa",
       "brand": "Carolina Herrera",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 650000,
-      "price": 710000,
+      "basePrice": 599000,
+      "price": 659000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 650000,
+      "priceDisfragancias": 599000,
       "priceDisperfumes": null,
       "stockDisfragancias": true,
       "stockDisperfumes": null,
@@ -17755,17 +17755,17 @@
       "name": "Jean Paul Gaultier Le Beau Narcisse",
       "brand": "Jean Paul Gaultier",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 470000,
-      "price": 530000,
+      "basePrice": 390000,
+      "price": 450000,
       "margin": 60000,
-      "supplier": "Disperfumes",
+      "supplier": "Disfragancias",
       "compared": true,
-      "priceDisfragancias": 590000,
+      "priceDisfragancias": 390000,
       "priceDisperfumes": 470000,
       "stockDisfragancias": true,
       "stockDisperfumes": true,
       "inStock": true,
-      "image": "https://disperfumes.com/wp-content/uploads/2026/11/Jeanpaulgaultierlebeaunarcisse_2.webp"
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Jeanpaulgaultierlebeaunarcisse_2.jpg?v=1786038076"
     },
     {
       "id": "orig-1515",
