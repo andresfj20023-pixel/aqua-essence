@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 06/12/2026 09:44 AM
+// Actualizado: 06/12/2026 12:46 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
