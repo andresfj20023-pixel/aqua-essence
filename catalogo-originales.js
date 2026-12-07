@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 06/12/2026 09:38 PM
+// Actualizado: 07/12/2026 12:43 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -26377,8 +26377,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Rasasi Hawas Chrome",
     "brand": "Rasasi",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 380000,
-    "basePrice": 320000,
+    "price": 339000,
+    "basePrice": 279000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/HawasChromeRasasi.jpg?v=1785612386",
     "compared": false,
