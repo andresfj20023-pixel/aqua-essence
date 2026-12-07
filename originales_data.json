@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "07/12/2026 03:55 PM",
+    "lastUpdated": "07/12/2026 06:56 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -12526,9 +12526,9 @@
       "compared": false,
       "priceDisfragancias": 290000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Emperstallion53setderegalo.jpg?v=1768327305"
     },
     {
@@ -27775,9 +27775,9 @@
       "compared": false,
       "priceDisfragancias": 750000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_705be287-8b4a-42a8-b3cd-6db438f02687.jpg?v=1757374990"
     },
     {
