@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "07/12/2026 09:48 PM",
+    "lastUpdated": "08/12/2026 12:51 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -682,8 +682,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 350000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/CAROLINA-HERRERA-212-MEN-NYC-EDT-HOMBRE-2.jpg",
       "isBestseller": true,
       "rank": 34,
@@ -1141,9 +1141,9 @@
       "compared": false,
       "priceDisfragancias": 260000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/setfakharblack_1.jpg?v=1778945337",
       "isBestseller": true,
       "rank": 57,
@@ -6491,7 +6491,7 @@
       "compared": true,
       "priceDisfragancias": 229000,
       "priceDisperfumes": 180000,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": true,
       "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2025/11/Bharara_mast_perfume_Rome_Paradox.webp"
@@ -24087,8 +24087,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 299000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2026/09/images.jpg"
     },
     {
@@ -31108,8 +31108,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 120000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/02/descarga-1.jpeg"
     },
     {
