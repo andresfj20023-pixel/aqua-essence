@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 08/12/2026 06:48 PM
+// Actualizado: 08/12/2026 09:45 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -1462,25 +1462,25 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Afnan 9 AM Dive",
     "brand": "Afnan",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 230000,
-    "basePrice": 170000,
+    "price": 330000,
+    "basePrice": 270000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Afnan-9-am-dive.webp",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-954",
     "name": "Afnan 9 PM Elixir",
     "brand": "Afnan",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 259800,
-    "basePrice": 199800,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2025/09/1_26655d54-d7d9-47da-afb1-5ed373dec83c.webp",
+    "price": 321000,
+    "basePrice": 261000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_26655d54-d7d9-47da-afb1-5ed373dec83c.jpg?v=1755949514",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,
@@ -20467,8 +20467,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Maison Francis Kurkdjian Grand Soir",
     "brand": "Maison Francis Kurkdjian",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 1110000,
-    "basePrice": 1050000,
+    "price": 1450000,
+    "basePrice": 1390000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_f59b6fb5-556a-441e-99ab-1da6daf82158.jpg?v=1755026018",
     "compared": false,
@@ -21630,7 +21630,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-209",
