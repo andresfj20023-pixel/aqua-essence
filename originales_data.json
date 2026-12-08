@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "08/12/2026 03:53 PM",
+    "lastUpdated": "08/12/2026 06:48 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -21621,9 +21621,9 @@
       "compared": false,
       "priceDisfragancias": 380000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Laverne_Sense_x_Giorgiona_Rodriguez.jpg?v=1768314288"
     },
     {
