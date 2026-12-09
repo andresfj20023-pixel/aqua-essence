@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 09/12/2026 01:16 PM
+// Actualizado: 09/12/2026 04:33 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -21052,8 +21052,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Mancera Aoud cafe Tester",
     "brand": "Mancera",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 359000,
-    "basePrice": 299000,
+    "price": 480000,
+    "basePrice": 420000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2026/09/images.jpg",
     "compared": false,
@@ -29730,7 +29730,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1649",
@@ -29820,7 +29820,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-389",
@@ -29887,8 +29887,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Versace Eros Najim",
     "brand": "Versace",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 359900,
-    "basePrice": 299900,
+    "price": 390000,
+    "basePrice": 330000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/05/375x500.99116.jpg",
     "compared": false,
@@ -29940,7 +29940,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-2112",
@@ -30802,8 +30802,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Yves Saint Laurent Y Le Parfum 100 mililitros",
     "brand": "Yves Saint Laurent",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 559800,
-    "basePrice": 499800,
+    "price": 730000,
+    "basePrice": 670000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Yves-saint-laurent-y-le-parfum-2.webp",
     "compared": false,
