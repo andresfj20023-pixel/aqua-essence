@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 09/12/2026 10:35 AM
+// Actualizado: 09/12/2026 01:16 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -382,8 +382,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Lancome La Vie Est Belle EDP",
     "brand": "Lancome",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 459800,
-    "basePrice": 399800,
+    "price": 490000,
+    "basePrice": 430000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2022/11/LANCOME-LA-VIE-EST-BELLE-EDP-DAMA-2.jpg",
     "compared": false,
