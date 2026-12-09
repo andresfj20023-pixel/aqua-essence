@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "09/12/2026 04:33 PM",
+    "lastUpdated": "09/12/2026 06:51 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -10452,9 +10452,9 @@
       "compared": false,
       "priceDisfragancias": 790000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/DiorSauvageExtrait.jpg?v=1787099744"
     },
     {
@@ -13122,8 +13122,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 260000,
       "stockDisfragancias": null,
-      "stockDisperfumes": false,
-      "inStock": false,
+      "stockDisperfumes": true,
+      "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2024/02/SALVATORE-FERRAGAMO-SIGNORINA-ELEGANZA.jpg"
     },
     {
