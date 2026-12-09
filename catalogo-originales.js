@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 09/12/2026 06:51 PM
+// Actualizado: 09/12/2026 09:57 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -705,7 +705,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "💎 Bestseller",
     "isBestseller": true,
     "rank": 47,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1332",
@@ -15150,7 +15150,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1750",
@@ -21202,8 +21202,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Mancera Intense Instant Crush",
     "brand": "Mancera",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 540000,
-    "basePrice": 480000,
+    "price": 710000,
+    "basePrice": 650000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_66bc2da2-3b1a-4cb9-bf3c-dc6826f38a13.jpg?v=1758647661",
     "compared": false,

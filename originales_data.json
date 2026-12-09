@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "09/12/2026 06:51 PM",
+    "lastUpdated": "09/12/2026 09:57 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -942,8 +942,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 425000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/CAROLINA-HERRERA-VERY-GOOD-GIRL-DAMA-2.jpg",
       "isBestseller": true,
       "rank": 47,
@@ -17355,8 +17355,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 150000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/02/JUICY-COUTURE-VIVA-LA-JUICY-I-AM.jpg"
     },
     {
@@ -24215,12 +24215,12 @@
       "name": "Mancera Intense Instant Crush",
       "brand": "Mancera",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 480000,
-      "price": 540000,
+      "basePrice": 650000,
+      "price": 710000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 480000,
+      "priceDisfragancias": 650000,
       "priceDisperfumes": null,
       "stockDisfragancias": true,
       "stockDisperfumes": null,
