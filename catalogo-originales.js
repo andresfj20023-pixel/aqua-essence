@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 09/12/2026 09:57 PM
+// Actualizado: 10/12/2026 01:12 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -2227,8 +2227,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Amouage Guidance Set de Regalo",
     "brand": "Amouage",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 2160000,
-    "basePrice": 2100000,
+    "price": 2050000,
+    "basePrice": 1990000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Amouage_Guidance_Set_de_Regalo.jpg?v=1776221750",
     "compared": false,
@@ -25327,8 +25327,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Set de Regalo Rabanne Million Gold",
     "brand": "Paco Rabanne",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 650000,
-    "basePrice": 590000,
+    "price": 610000,
+    "basePrice": 550000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/RabanneMillionGoldmasculinasetderegalo_1.jpg?v=1785169790",
     "compared": false,
@@ -31275,7 +31275,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-188",
