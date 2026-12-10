@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "10/12/2026 04:31 PM",
+    "lastUpdated": "10/12/2026 07:03 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -8787,8 +8787,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 340000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/CAROLINA-HERRERA-CH-HOMBRE-EDT-2.jpg"
     },
     {
@@ -10180,9 +10180,9 @@
       "compared": false,
       "priceDisfragancias": 1890000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/CreedIrisDebonair.jpg?v=1790777694"
     },
     {
@@ -25838,8 +25838,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 399800,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/06/Montale-intense-cafe-2.webp"
     },
     {
@@ -28659,9 +28659,9 @@
       "compared": false,
       "priceDisfragancias": 210000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/tommy.jpg?v=1762274866"
     },
     {
@@ -30733,9 +30733,9 @@
       "compared": false,
       "priceDisfragancias": 199000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/RayhaanLion.png?v=1776442611"
     },
     {
