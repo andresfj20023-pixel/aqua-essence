@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 10/12/2026 01:26 PM
+// Actualizado: 10/12/2026 04:31 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -472,10 +472,10 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Moschino Toy Boy 2",
     "brand": "Moschino",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 239800,
-    "basePrice": 179800,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2026/03/1_5fc2b814-db0a-4c94-a3df-d0d0ca56f461.webp",
+    "price": 420000,
+    "basePrice": 360000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_5fc2b814-db0a-4c94-a3df-d0d0ca56f461.jpg?v=1772793184",
     "compared": true,
     "badge": "⭐ Favorito Viral",
     "isBestseller": true,
@@ -3922,15 +3922,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Club de Nuit Oud",
     "brand": "Armaf",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 259800,
-    "basePrice": 199800,
+    "price": 330000,
+    "basePrice": 270000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/armafclubdenuitoud2.webp",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1493",
@@ -15247,8 +15247,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Jean Paul Gaultier Scandal intense For Her",
     "brand": "Jean Paul",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 640000,
-    "basePrice": 580000,
+    "price": 550000,
+    "basePrice": 490000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/JeanPaulGaultierScandalintenseForHer.png?v=1755520075",
     "compared": false,
@@ -31590,7 +31590,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-502",
