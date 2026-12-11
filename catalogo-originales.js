@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 11/12/2026 10:32 AM
+// Actualizado: 11/12/2026 01:13 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -685,7 +685,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "price": 370000,
     "basePrice": 310000,
     "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/The_One_For_Men_Parfum_2.jpg?v=1793399097",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/The_One_For_Men_Parfum.jpg?v=1793399087",
     "compared": false,
     "badge": "💎 Bestseller",
     "isBestseller": true,
@@ -13080,7 +13080,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-275",
@@ -19297,15 +19297,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Loewe Esencia EDP",
     "brand": "Loewe",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 650000,
-    "basePrice": 590000,
+    "price": 709000,
+    "basePrice": 649000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_81ab464c-1450-490f-908c-59f850688a0b.jpg?v=1773457112",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-555",
@@ -19372,15 +19372,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Loewe Solo Elixir",
     "brand": "Loewe",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 1010000,
-    "basePrice": 950000,
+    "price": 959000,
+    "basePrice": 899000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_446d0022-d6bb-41f4-b064-ed80dbd80afc.jpg?v=1773593956",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-2041",

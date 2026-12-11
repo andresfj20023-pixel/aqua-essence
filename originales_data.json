@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "11/12/2026 10:32 AM",
+    "lastUpdated": "11/12/2026 01:13 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -924,7 +924,7 @@
       "stockDisfragancias": true,
       "stockDisperfumes": null,
       "inStock": true,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/The_One_For_Men_Parfum_2.jpg?v=1793399097",
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/The_One_For_Men_Parfum.jpg?v=1793399087",
       "isBestseller": true,
       "rank": 46,
       "badge": "💎 Bestseller"
@@ -15008,9 +15008,9 @@
       "compared": false,
       "priceDisfragancias": 530000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/GivenchyL_interditelixir.jpg?v=1791734769"
     },
     {
@@ -22056,16 +22056,16 @@
       "name": "Loewe Esencia EDP",
       "brand": "Loewe",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 590000,
-      "price": 650000,
+      "basePrice": 649000,
+      "price": 709000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 590000,
+      "priceDisfragancias": 649000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_81ab464c-1450-490f-908c-59f850688a0b.jpg?v=1773457112"
     },
     {
@@ -22141,16 +22141,16 @@
       "name": "Loewe Solo Elixir",
       "brand": "Loewe",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 950000,
-      "price": 1010000,
+      "basePrice": 899000,
+      "price": 959000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 950000,
+      "priceDisfragancias": 899000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_446d0022-d6bb-41f4-b064-ed80dbd80afc.jpg?v=1773593956"
     },
     {
