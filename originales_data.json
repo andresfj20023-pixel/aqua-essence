@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "10/12/2026 10:07 PM",
+    "lastUpdated": "11/12/2026 01:04 AM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -9551,9 +9551,9 @@
       "compared": false,
       "priceDisfragancias": 450000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Chanel_Chance_EDT.jpg?v=1763491522"
     },
     {
