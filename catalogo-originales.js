@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 11/12/2026 07:00 PM
+// Actualizado: 11/12/2026 09:56 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -10653,21 +10653,6 @@ const ORIGINAL_PRODUCTS_DATA = [
     "inStock": true
   },
   {
-    "id": "orig-1543",
-    "name": "Electro Touch",
-    "brand": "Electro Touch",
-    "variant": "100% Original Sellado · Código Batch",
-    "price": 410000,
-    "basePrice": 350000,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2025/01/tous_rosa.webp",
-    "compared": false,
-    "badge": "Original 100%",
-    "isBestseller": false,
-    "rank": 9999,
-    "inStock": false
-  },
-  {
     "id": "orig-1267",
     "name": "Elixir 88 By Stallion 53",
     "brand": "Elixir 88",
@@ -12540,7 +12525,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1563",
@@ -16185,7 +16170,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-115",
@@ -28623,6 +28608,21 @@ const ORIGINAL_PRODUCTS_DATA = [
     "inStock": false
   },
   {
+    "id": "orig-1543",
+    "name": "Tous Electro Touch",
+    "brand": "Tous",
+    "variant": "100% Original Sellado · Código Batch",
+    "price": 410000,
+    "basePrice": 350000,
+    "supplier": "Disperfumes",
+    "image": "https://disperfumes.com/wp-content/uploads/2025/01/tous_rosa.webp",
+    "compared": false,
+    "badge": "Original 100%",
+    "isBestseller": false,
+    "rank": 9999,
+    "inStock": false
+  },
+  {
     "id": "orig-1004",
     "name": "Tous Kaos",
     "brand": "Tous",
@@ -28732,15 +28732,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Tous Man",
     "brand": "Tous",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 210000,
-    "basePrice": 150000,
+    "price": 230000,
+    "basePrice": 170000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Tous-Man-2.webp",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1547",
@@ -28815,7 +28815,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1633",

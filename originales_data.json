@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "11/12/2026 07:00 PM",
+    "lastUpdated": "11/12/2026 09:56 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -12260,23 +12260,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Edenundomingoconsol_1.jpg?v=1796092276"
     },
     {
-      "id": "orig-1543",
-      "name": "Electro Touch",
-      "brand": "Electro Touch",
-      "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 350000,
-      "price": 410000,
-      "margin": 60000,
-      "supplier": "Disperfumes",
-      "compared": false,
-      "priceDisfragancias": null,
-      "priceDisperfumes": 350000,
-      "stockDisfragancias": null,
-      "stockDisperfumes": false,
-      "inStock": false,
-      "image": "https://disperfumes.com/wp-content/uploads/2025/01/tous_rosa.webp"
-    },
-    {
       "id": "orig-1267",
       "name": "Elixir 88 By Stallion 53",
       "brand": "Elixir 88",
@@ -14396,9 +14379,9 @@
       "compared": false,
       "priceDisfragancias": 550000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/tommy_247eef30-44ef-4efa-9bb2-e75d7eb4c189.jpg?v=1763049398"
     },
     {
@@ -18527,9 +18510,9 @@
       "compared": false,
       "priceDisfragancias": 230000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Jomilanoallaboutyou.jpg?v=1789617227"
     },
     {
@@ -32626,6 +32609,23 @@
       "image": "https://disperfumes.com/wp-content/uploads/2023/09/TOUS-YOUR-POWERS-EDT.jpg"
     },
     {
+      "id": "orig-1543",
+      "name": "Tous Electro Touch",
+      "brand": "Tous",
+      "variant": "100% Original Sellado · Código Batch",
+      "basePrice": 350000,
+      "price": 410000,
+      "margin": 60000,
+      "supplier": "Disperfumes",
+      "compared": false,
+      "priceDisfragancias": null,
+      "priceDisperfumes": 350000,
+      "stockDisfragancias": null,
+      "stockDisperfumes": false,
+      "inStock": false,
+      "image": "https://disperfumes.com/wp-content/uploads/2025/01/tous_rosa.webp"
+    },
+    {
       "id": "orig-1004",
       "name": "Tous Kaos",
       "brand": "Tous",
@@ -32749,16 +32749,16 @@
       "name": "Tous Man",
       "brand": "Tous",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 150000,
-      "price": 210000,
+      "basePrice": 170000,
+      "price": 230000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 150000,
+      "priceDisperfumes": 170000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/01/Tous-Man-2.webp"
     },
     {
@@ -32842,8 +32842,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 190000,
       "stockDisfragancias": null,
-      "stockDisperfumes": false,
-      "inStock": false,
+      "stockDisperfumes": true,
+      "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2026/01/Tous-touch-2.webp"
     },
     {
@@ -35782,7 +35782,7 @@
       "compared": true,
       "priceDisfragancias": 210000,
       "priceDisperfumes": 149800,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": true,
       "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2025/11/1_d89587cb-c63c-4b54-8fd8-4cf171d29ec5.webp"
