@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 12/12/2026 03:51 PM
+// Actualizado: 12/12/2026 06:54 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -13125,7 +13125,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-2088",
@@ -14902,8 +14902,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Issey Miyake Issey Miyake L’Eau d’Issey Pour Homme Intense",
     "brand": "Issey Miyake",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 200000,
-    "basePrice": 140000,
+    "price": 240000,
+    "basePrice": 180000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/06/Miyake-intense-2.webp",
     "compared": false,
@@ -14992,8 +14992,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Issey Miyake L’Eau d’Issey Pour Homme Sport",
     "brand": "Issey Miyake",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 210000,
-    "basePrice": 150000,
+    "price": 220000,
+    "basePrice": 160000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/06/Miyake-sport-2.webp",
     "compared": false,
@@ -31170,7 +31170,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-860",
@@ -31215,7 +31215,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-779",

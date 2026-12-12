@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "12/12/2026 03:51 PM",
+    "lastUpdated": "12/12/2026 06:54 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -15059,9 +15059,9 @@
       "compared": false,
       "priceDisfragancias": 460000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Givenchy_L_interdit_Rouge_Ultime.jpg?v=1772768917"
     },
     {
@@ -17075,13 +17075,13 @@
       "name": "Issey Miyake Issey Miyake L’Eau d’Issey Pour Homme Intense",
       "brand": "Issey Miyake",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 140000,
-      "price": 200000,
+      "basePrice": 180000,
+      "price": 240000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 140000,
+      "priceDisperfumes": 180000,
       "stockDisfragancias": null,
       "stockDisperfumes": true,
       "inStock": true,
@@ -17177,13 +17177,13 @@
       "name": "Issey Miyake L’Eau d’Issey Pour Homme Sport",
       "brand": "Issey Miyake",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 150000,
-      "price": 210000,
+      "basePrice": 160000,
+      "price": 220000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 150000,
+      "priceDisperfumes": 160000,
       "stockDisfragancias": null,
       "stockDisperfumes": true,
       "inStock": true,
@@ -35510,9 +35510,9 @@
       "compared": false,
       "priceDisfragancias": 340000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LattafaArtOfUniversesetderegalo.jpg?v=1760934967"
     },
     {
@@ -35561,9 +35561,9 @@
       "compared": false,
       "priceDisfragancias": 240000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/3_5595ef13-0cce-4d24-9953-ecbb4ed91b0a.jpg?v=1755900347"
     },
     {
