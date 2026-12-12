@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 12/12/2026 06:54 PM
+// Actualizado: 12/12/2026 09:57 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -4800,7 +4800,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1640",
@@ -31147,8 +31147,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Lattafa Angham Second Song",
     "brand": "lattafa",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 321000,
-    "basePrice": 261000,
+    "price": 350000,
+    "basePrice": 290000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LattafaAnghamSecondSong_2.png?v=1774929789",
     "compared": false,

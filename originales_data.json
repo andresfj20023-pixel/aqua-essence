@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "12/12/2026 06:54 PM",
+    "lastUpdated": "12/12/2026 09:57 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -5624,9 +5624,9 @@
       "compared": false,
       "priceDisfragancias": 165000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/uniteddreamsloveyourself.jpg?v=1773196133"
     },
     {
@@ -35486,12 +35486,12 @@
       "name": "Lattafa Angham Second Song",
       "brand": "lattafa",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 261000,
-      "price": 321000,
+      "basePrice": 290000,
+      "price": 350000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 261000,
+      "priceDisfragancias": 290000,
       "priceDisperfumes": null,
       "stockDisfragancias": false,
       "stockDisperfumes": null,
