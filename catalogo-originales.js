@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 12/12/2026 12:55 PM
+// Actualizado: 12/12/2026 03:51 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -20505,7 +20505,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-711",
@@ -29100,7 +29100,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1671",
@@ -30712,8 +30712,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Yves Saint Laurent MYSLF L’Absolu",
     "brand": "Yves Saint Laurent",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 810000,
-    "basePrice": 750000,
+    "price": 759000,
+    "basePrice": 699000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_c12e68b4-a382-4b90-8ed1-b673066c3859.jpg?v=1759719008",
     "compared": false,

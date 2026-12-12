@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "12/12/2026 12:55 PM",
+    "lastUpdated": "12/12/2026 03:51 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -23423,9 +23423,9 @@
       "compared": false,
       "priceDisfragancias": 1490000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/MaisonFrancisKurkdjianOudSatinMoodExtraitdeParfum.jpg?v=1785604377"
     },
     {
@@ -33165,8 +33165,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 210000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2023/09/VICTORINOX-SWISS-ARMY-EDT.jpg"
     },
     {
@@ -34993,12 +34993,12 @@
       "name": "Yves Saint Laurent MYSLF L’Absolu",
       "brand": "Yves Saint Laurent",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 750000,
-      "price": 810000,
+      "basePrice": 699000,
+      "price": 759000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 750000,
+      "priceDisfragancias": 699000,
       "priceDisperfumes": null,
       "stockDisfragancias": true,
       "stockDisperfumes": null,
