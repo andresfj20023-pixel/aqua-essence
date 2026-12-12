@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 11/12/2026 09:56 PM
+// Actualizado: 12/12/2026 01:06 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -9060,7 +9060,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-158",
@@ -15217,8 +15217,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Jean Paul Gaultier Scandal Pour Homme Elixir",
     "brand": "Jean Paul",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 459800,
-    "basePrice": 399800,
+    "price": 600000,
+    "basePrice": 540000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2026/07/ScandalPourHommeElixir_3.webp",
     "compared": true,
@@ -15592,8 +15592,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Jean Paul Gaultier Scandal , pour Homme 100 mililitros LE ( PERFUM ), EDP INTENSE",
     "brand": "Jean Paul Gaultier",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 359800,
-    "basePrice": 299800,
+    "price": 459800,
+    "basePrice": 399800,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/jean-paul-gaultier-scandal-le-parfum-2_98ba5feb-fdfe-456d-b7d9-7d6f73a6e9d8.webp",
     "compared": false,
@@ -15607,26 +15607,11 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Jean Paul Gaultier Scandal Elixir Femenino",
     "brand": "Jean Paul Gaultier",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 459800,
-    "basePrice": 399800,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2026/07/ScandalPourHommeElixir_3.webp",
+    "price": 550000,
+    "basePrice": 490000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Jean_Paul_gaultier_scandal_for_her_ELIXIR_4.jpg?v=1786591401",
     "compared": true,
-    "badge": "Original 100%",
-    "isBestseller": false,
-    "rank": 9999,
-    "inStock": true
-  },
-  {
-    "id": "orig-1121",
-    "name": "Jean Paul Gaultier Scandal Intense",
-    "brand": "Jean Paul Gaultier",
-    "variant": "100% Original Sellado · Código Batch",
-    "price": 459800,
-    "basePrice": 399800,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2025/08/descarga-36.jpeg",
-    "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
@@ -15637,8 +15622,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Jean Paul Gaultier Scandal Intense",
     "brand": "Jean Paul Gaultier",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 559800,
-    "basePrice": 499800,
+    "price": 459800,
+    "basePrice": 399800,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/07/1_9068648b-7b45-4256-95ef-8d120e089d6c.webp",
     "compared": false,
@@ -15661,6 +15646,21 @@ const ORIGINAL_PRODUCTS_DATA = [
     "isBestseller": false,
     "rank": 9999,
     "inStock": false
+  },
+  {
+    "id": "orig-1121",
+    "name": "Jean Paul Gaultier Scandal Intense EDP INTENSE 80 ML",
+    "brand": "Jean Paul Gaultier",
+    "variant": "100% Original Sellado · Código Batch",
+    "price": 410000,
+    "basePrice": 350000,
+    "supplier": "Disperfumes",
+    "image": "https://disperfumes.com/wp-content/uploads/2025/08/descarga-36.jpeg",
+    "compared": false,
+    "badge": "Original 100%",
+    "isBestseller": false,
+    "rank": 9999,
+    "inStock": true
   },
   {
     "id": "orig-1521",
