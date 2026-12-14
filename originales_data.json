@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "14/12/2026 01:36 PM",
+    "lastUpdated": "14/12/2026 04:27 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -8362,8 +8362,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 250000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/CALVIN-KLEIN-WOMEN-EDP-DAMA-2.jpg"
     },
     {
@@ -20193,9 +20193,9 @@
       "compared": false,
       "priceDisfragancias": 690000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Lancome_la_vie_est_belle_very_cherry.jpg?v=1797184840"
     },
     {
@@ -22046,9 +22046,9 @@
       "compared": false,
       "priceDisfragancias": 649000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_81ab464c-1450-490f-908c-59f850688a0b.jpg?v=1773457112"
     },
     {
