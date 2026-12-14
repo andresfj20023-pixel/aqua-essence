@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 14/12/2026 04:27 PM
+// Actualizado: 14/12/2026 07:11 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -2932,8 +2932,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Ariana Grande Cloud EDP 100 ml",
     "brand": "Ariana Grande",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 290000,
-    "basePrice": 230000,
+    "price": 310000,
+    "basePrice": 250000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2022/11/ARIANA-GRANDE-CLOUD-EDP-DAMA-2.jpg",
     "compared": false,
@@ -6735,7 +6735,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-969",

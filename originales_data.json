@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "14/12/2026 04:27 PM",
+    "lastUpdated": "14/12/2026 07:11 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -3509,13 +3509,13 @@
       "name": "Ariana Grande Cloud EDP 100 ml",
       "brand": "Ariana Grande",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 230000,
-      "price": 290000,
+      "basePrice": 250000,
+      "price": 310000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": false,
       "priceDisfragancias": null,
-      "priceDisperfumes": 230000,
+      "priceDisperfumes": 250000,
       "stockDisfragancias": null,
       "stockDisperfumes": true,
       "inStock": true,
@@ -7817,9 +7817,9 @@
       "compared": false,
       "priceDisfragancias": 620000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/3_9645e145-63c5-4bb4-aca8-356edf5065ac.jpg?v=1757773338"
     },
     {
