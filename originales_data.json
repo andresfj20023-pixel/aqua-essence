@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "15/12/2026 04:27 PM",
+    "lastUpdated": "15/12/2026 07:05 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -9245,9 +9245,9 @@
       "compared": false,
       "priceDisfragancias": 590000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/carolina_herrera_very_good_girl_set_de_regalo.png?v=1787613499"
     },
     {
@@ -15519,8 +15519,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 130000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/02/GUESS-BY-MARCIANO-1.jpg"
     },
     {
@@ -20398,8 +20398,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 149800,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/01/LATTAFA-FACKAR-ROSE.jpg"
     },
     {
