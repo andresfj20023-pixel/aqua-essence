@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "16/12/2026 12:54 AM",
+    "lastUpdated": "16/12/2026 03:31 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -12221,8 +12221,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 250000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/10/dumontnitroredintensely.webp"
     },
     {
