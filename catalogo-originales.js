@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 17/12/2026 12:33 PM
+// Actualizado: 17/12/2026 03:30 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -13429,7 +13429,7 @@ const ORIGINAL_PRODUCTS_DATA = [
   },
   {
     "id": "orig-13",
-    "name": "Guerlain Vétiver Eau de Toilette",
+    "name": "Guerlain Vetiver Eau de Toilette",
     "brand": "Guerlain",
     "variant": "100% Original Sellado · Código Batch",
     "price": 509000,
@@ -19710,7 +19710,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-2",
@@ -19725,7 +19725,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-4",
@@ -19740,7 +19740,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-3",
@@ -19755,7 +19755,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-598",
