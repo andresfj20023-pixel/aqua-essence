@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "17/12/2026 09:28 PM",
+    "lastUpdated": "18/12/2026 12:32 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -1715,8 +1715,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 149800,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2023/09/AFNAN-9-PM-EDP.jpg"
     },
     {
@@ -4240,13 +4240,13 @@
       "name": "Armaf Odyssey Go Mango Tropical",
       "brand": "Armaf",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 149800,
-      "price": 209800,
+      "basePrice": 170000,
+      "price": 230000,
       "margin": 60000,
       "supplier": "Disperfumes",
       "compared": true,
       "priceDisfragancias": 245000,
-      "priceDisperfumes": 149800,
+      "priceDisperfumes": 170000,
       "stockDisfragancias": true,
       "stockDisperfumes": true,
       "inStock": true,

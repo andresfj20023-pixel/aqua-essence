@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 17/12/2026 09:28 PM
+// Actualizado: 18/12/2026 12:32 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -1350,7 +1350,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1957",
@@ -3577,8 +3577,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Armaf Odyssey Go Mango Tropical",
     "brand": "Armaf",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 209800,
-    "basePrice": 149800,
+    "price": 230000,
+    "basePrice": 170000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/10/1_75008cf6-b909-4da9-8b84-9901bfdb515b.webp",
     "compared": true,
