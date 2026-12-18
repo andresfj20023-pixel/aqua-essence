@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 18/12/2026 12:34 PM
+// Actualizado: 18/12/2026 03:30 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -97,8 +97,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Afnan 9 PM Night Out",
     "brand": "Afnan",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 400000,
-    "basePrice": 340000,
+    "price": 409000,
+    "basePrice": 349000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LV_Ombre_Nomade_6.jpg?v=1785510545",
     "compared": true,
@@ -997,8 +997,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "ALBANE NOBLE RED SOLAR",
     "brand": "ALBANE NOBLE",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 180000,
-    "basePrice": 120000,
+    "price": 240000,
+    "basePrice": 180000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2024/01/ALBANE-NOBLE-RED-SOLAR.jpg",
     "compared": false,
@@ -1342,8 +1342,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "AFNAN 9 PM EDP 100ML",
     "brand": "Afnan",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 209800,
-    "basePrice": 149800,
+    "price": 340000,
+    "basePrice": 280000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2023/09/AFNAN-9-PM-EDP.jpg",
     "compared": false,
@@ -25477,15 +25477,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Paris Corner Marshmallow Blush",
     "brand": "Paris Corner",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 259800,
-    "basePrice": 199800,
+    "price": 480000,
+    "basePrice": 420000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/10/1_ff5373a9-34f5-41cf-b823-ca7647db72dd.webp",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1171",
