@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "18/12/2026 03:30 PM",
+    "lastUpdated": "18/12/2026 06:30 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -8344,9 +8344,9 @@
       "compared": false,
       "priceDisfragancias": 299000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Calvin_Klein_Euphoria_Bold_Elixir_EDP.jpg?v=1797526530"
     },
     {
@@ -8378,9 +8378,9 @@
       "compared": false,
       "priceDisfragancias": 299000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Calvin_Klein_Euphoria_magnetic_Elixir_EDP.jpg?v=1797527178"
     },
     {
@@ -9364,9 +9364,9 @@
       "compared": false,
       "priceDisfragancias": 490000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/212vipblack_SET_DE_REGALO.jpg?v=1773196353"
     },
     {
@@ -14362,9 +14362,9 @@
       "compared": false,
       "priceDisfragancias": 495000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Gicela_ospina_Solaris.jpg?v=1797529320"
     },
     {
@@ -35561,9 +35561,9 @@
       "compared": false,
       "priceDisfragancias": 310000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/ARTISANETHNIQUESET.jpg?v=1778698672"
     },
     {
