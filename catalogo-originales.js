@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 19/12/2026 06:29 AM
+// Actualizado: 19/12/2026 09:27 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -9427,15 +9427,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Diesel Spirit of the Brave",
     "brand": "Diesel",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 320000,
-    "basePrice": 260000,
+    "price": 350000,
+    "basePrice": 290000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/products/Diesel-spirit-of-the-brave-2.jpg?v=1699805360",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1696",

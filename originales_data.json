@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "19/12/2026 06:29 AM",
+    "lastUpdated": "19/12/2026 09:27 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -10870,16 +10870,16 @@
       "name": "Diesel Spirit of the Brave",
       "brand": "Diesel",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 260000,
-      "price": 320000,
+      "basePrice": 290000,
+      "price": 350000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 260000,
+      "priceDisfragancias": 290000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/products/Diesel-spirit-of-the-brave-2.jpg?v=1699805360"
     },
     {
