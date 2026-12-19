@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 19/12/2026 03:29 AM
+// Actualizado: 19/12/2026 06:29 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -472,8 +472,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Moschino Toy Boy 2",
     "brand": "Moschino",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 420000,
-    "basePrice": 360000,
+    "price": 359000,
+    "basePrice": 299000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_5fc2b814-db0a-4c94-a3df-d0d0ca56f461.jpg?v=1772793184",
     "compared": true,
@@ -9427,15 +9427,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Diesel Spirit of the Brave",
     "brand": "Diesel",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 350000,
-    "basePrice": 290000,
+    "price": 320000,
+    "basePrice": 260000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/products/Diesel-spirit-of-the-brave-2.jpg?v=1699805360",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1696",
@@ -18840,7 +18840,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-631",
@@ -23107,8 +23107,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Moschino Toy 2 Yummy",
     "brand": "Moschino",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 410000,
-    "basePrice": 350000,
+    "price": 370000,
+    "basePrice": 310000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/MoschinoToy2Yummy.jpg?v=1790771446",
     "compared": false,
