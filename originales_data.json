@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "19/12/2026 12:28 PM",
+    "lastUpdated": "19/12/2026 03:23 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -9381,9 +9381,9 @@
       "compared": false,
       "priceDisfragancias": 530000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/set212viprose.jpg?v=1796742379"
     },
     {
