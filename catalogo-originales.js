@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 19/12/2026 06:23 PM
+// Actualizado: 19/12/2026 09:20 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -97,15 +97,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Afnan 9 PM Night Out",
     "brand": "Afnan",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 350000,
-    "basePrice": 290000,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2026/03/Afnan_9_PM_Night_Out_COLOMBIA.webp",
+    "price": 409000,
+    "basePrice": 349000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LV_Ombre_Nomade_6.jpg?v=1785510545",
     "compared": true,
     "badge": "🔥 Más Vendido",
     "isBestseller": true,
     "rank": 7,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-2",
@@ -16230,7 +16230,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1139",
@@ -18967,8 +18967,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Legend Spirit EDP",
     "brand": "Legend Spirit",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 270000,
-    "basePrice": 210000,
+    "price": 290000,
+    "basePrice": 230000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Legend-spirit-2.webp",
     "compared": false,
@@ -31770,7 +31770,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-866",
