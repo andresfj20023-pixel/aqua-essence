@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "19/12/2026 09:27 AM",
+    "lastUpdated": "19/12/2026 12:28 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -9381,9 +9381,9 @@
       "compared": false,
       "priceDisfragancias": 530000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/set212viprose.jpg?v=1796742379"
     },
     {
@@ -20772,8 +20772,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 140000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2023/04/LATTAFA-PRIDE-NEBRAS-EDP.jpg"
     },
     {
