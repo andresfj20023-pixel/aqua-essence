@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "20/12/2026 12:31 PM",
+    "lastUpdated": "20/12/2026 03:28 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -161,7 +161,7 @@
       "compared": true,
       "priceDisfragancias": 320000,
       "priceDisperfumes": 170000,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": true,
       "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2025/02/Lattafa-khamrah-2.webp",
@@ -2972,7 +2972,7 @@
       "compared": true,
       "priceDisfragancias": 380000,
       "priceDisperfumes": 310000,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": true,
       "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2026/09/AnotherlablycheFiyi88.webp"
@@ -13512,9 +13512,9 @@
       "compared": false,
       "priceDisfragancias": 295000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_0b2406b4-ff45-4def-b3dc-44b41827f2ef.jpg?v=1760959403"
     },
     {
