@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "20/12/2026 06:37 PM",
+    "lastUpdated": "20/12/2026 09:34 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -2972,7 +2972,7 @@
       "compared": true,
       "priceDisfragancias": 380000,
       "priceDisperfumes": 310000,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": true,
       "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2026/09/AnotherlablycheFiyi88.webp"
@@ -5080,9 +5080,9 @@
       "compared": false,
       "priceDisfragancias": 890000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Atkinsons_Born_for_Eternity_Parfum_Intense.jpg?v=1785270094"
     },
     {
@@ -9364,9 +9364,9 @@
       "compared": false,
       "priceDisfragancias": 490000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/212vipblack_SET_DE_REGALO.jpg?v=1773196353"
     },
     {
@@ -10265,9 +10265,9 @@
       "compared": false,
       "priceDisfragancias": 1890000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/CreedIrisDebonair.jpg?v=1790777694"
     },
     {
