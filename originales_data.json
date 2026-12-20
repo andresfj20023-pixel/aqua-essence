@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "20/12/2026 03:28 PM",
+    "lastUpdated": "20/12/2026 06:37 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -6610,7 +6610,7 @@
       "compared": true,
       "priceDisfragancias": 239000,
       "priceDisperfumes": 180000,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": true,
       "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2025/11/Bharara_mast_perfume_Rome_Paradox.webp"
@@ -8174,9 +8174,9 @@
       "compared": false,
       "priceDisfragancias": 219000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Calvinkleinckoneessence.jpg?v=1788702647"
     },
     {
