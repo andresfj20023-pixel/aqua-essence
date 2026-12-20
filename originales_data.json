@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "20/12/2026 03:30 AM",
+    "lastUpdated": "20/12/2026 06:32 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -7971,8 +7971,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 70000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/11/375x500.3866.jpg"
     },
     {
