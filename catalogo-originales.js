@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 20/12/2026 09:34 PM
+// Actualizado: 21/12/2026 12:41 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -17478,6 +17478,21 @@ const ORIGINAL_PRODUCTS_DATA = [
     "inStock": false
   },
   {
+    "id": "orig-19",
+    "name": "Lancome Idole Peach 'N Roses",
+    "brand": "Lancôme",
+    "variant": "100% Original Sellado · Código Batch",
+    "price": 650000,
+    "basePrice": 590000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/lancome_idole_peach_n_roses.jpg?v=1797286645",
+    "compared": false,
+    "badge": "Original 100%",
+    "isBestseller": false,
+    "rank": 9999,
+    "inStock": true
+  },
+  {
     "id": "orig-226",
     "name": "Lancome La Vie Est Belle L'Eau de Parfum Sparkling",
     "brand": "Lancôme",
@@ -17531,21 +17546,6 @@ const ORIGINAL_PRODUCTS_DATA = [
     "basePrice": 495000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_2afb3730-a95d-4c26-9ade-eb26c0e9f2f5.jpg?v=1774644139",
-    "compared": false,
-    "badge": "Original 100%",
-    "isBestseller": false,
-    "rank": 9999,
-    "inStock": true
-  },
-  {
-    "id": "orig-19",
-    "name": "Lancôme Idôle Peach 'N Roses",
-    "brand": "Lancôme",
-    "variant": "100% Original Sellado · Código Batch",
-    "price": 650000,
-    "basePrice": 590000,
-    "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/lancome_idole_peach_n_roses.jpg?v=1797286645",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,

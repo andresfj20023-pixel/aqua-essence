@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "20/12/2026 09:34 PM",
+    "lastUpdated": "21/12/2026 12:41 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -19995,6 +19995,23 @@
       "image": "https://disperfumes.com/wp-content/uploads/2025/03/375x500.171.jpg"
     },
     {
+      "id": "orig-19",
+      "name": "Lancome Idole Peach 'N Roses",
+      "brand": "Lancôme",
+      "variant": "100% Original Sellado · Código Batch",
+      "basePrice": 590000,
+      "price": 650000,
+      "margin": 60000,
+      "supplier": "Disfragancias",
+      "compared": false,
+      "priceDisfragancias": 590000,
+      "priceDisperfumes": null,
+      "stockDisfragancias": true,
+      "stockDisperfumes": null,
+      "inStock": true,
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/lancome_idole_peach_n_roses.jpg?v=1797286645"
+    },
+    {
       "id": "orig-226",
       "name": "Lancome La Vie Est Belle L'Eau de Parfum Sparkling",
       "brand": "Lancôme",
@@ -20061,23 +20078,6 @@
       "stockDisperfumes": null,
       "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_2afb3730-a95d-4c26-9ade-eb26c0e9f2f5.jpg?v=1774644139"
-    },
-    {
-      "id": "orig-19",
-      "name": "Lancôme Idôle Peach 'N Roses",
-      "brand": "Lancôme",
-      "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 590000,
-      "price": 650000,
-      "margin": 60000,
-      "supplier": "Disfragancias",
-      "compared": false,
-      "priceDisfragancias": 590000,
-      "priceDisperfumes": null,
-      "stockDisfragancias": true,
-      "stockDisperfumes": null,
-      "inStock": true,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/lancome_idole_peach_n_roses.jpg?v=1797286645"
     },
     {
       "id": "orig-1001",
