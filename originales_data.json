@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "21/12/2026 06:31 PM",
+    "lastUpdated": "21/12/2026 09:29 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -6645,8 +6645,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 170000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/10/Bharara_Mast_Rome_Pour_Femme_61f589d4-33ea-49b3-b577-ac1a376dd1af.webp"
     },
     {
@@ -21401,8 +21401,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 190000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/07/LattafaVictoria.webp"
     },
     {
@@ -34456,9 +34456,9 @@
       "compared": false,
       "priceDisfragancias": 490000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_09f459a5-01d8-418c-b9f6-ac04a7f437bb.jpg?v=1771883335"
     },
     {
