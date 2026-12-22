@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "22/12/2026 12:39 PM",
+    "lastUpdated": "22/12/2026 03:37 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -21044,8 +21044,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 170000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/02/lattafaeclaire2.webp"
     },
     {
@@ -35409,8 +35409,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 370000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/09/1_60bb4b87-ed1f-4d05-8e9f-0c6d4d6e619c.webp"
     },
     {
