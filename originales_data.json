@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "22/12/2026 03:37 PM",
+    "lastUpdated": "22/12/2026 06:33 PM",
     "marginCOP": 60000,
     "totalOriginals": 2128,
     "sources": [
@@ -10275,12 +10275,12 @@
       "name": "Creed Oud Zarian",
       "brand": "Creed",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 1710000,
-      "price": 1770000,
+      "basePrice": 1890000,
+      "price": 1950000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 1710000,
+      "priceDisfragancias": 1890000,
       "priceDisperfumes": null,
       "stockDisfragancias": true,
       "stockDisperfumes": null,
@@ -36013,17 +36013,17 @@
       "name": "Lattafa Nebras Elixir",
       "brand": "lattafa",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 290000,
-      "price": 350000,
+      "basePrice": 190000,
+      "price": 250000,
       "margin": 60000,
-      "supplier": "Disfragancias",
+      "supplier": "Disperfumes",
       "compared": true,
       "priceDisfragancias": 290000,
       "priceDisperfumes": 190000,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": false,
-      "inStock": true,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_b3bdec2a-ca5b-4926-b88f-e394c116ea03.jpg?v=1762266942"
+      "inStock": false,
+      "image": "https://disperfumes.com/wp-content/uploads/2026/04/1_b3bdec2a-ca5b-4926-b88f-e394c116ea03.webp"
     },
     {
       "id": "orig-406",

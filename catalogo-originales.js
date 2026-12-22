@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 22/12/2026 03:37 PM
+// Actualizado: 22/12/2026 06:33 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -8902,8 +8902,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Creed Oud Zarian",
     "brand": "Creed",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 1770000,
-    "basePrice": 1710000,
+    "price": 1950000,
+    "basePrice": 1890000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Creed_Oud_Zarian.jpg?v=1764213995",
     "compared": false,
@@ -31612,15 +31612,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Lattafa Nebras Elixir",
     "brand": "lattafa",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 350000,
-    "basePrice": 290000,
-    "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_b3bdec2a-ca5b-4926-b88f-e394c116ea03.jpg?v=1762266942",
+    "price": 250000,
+    "basePrice": 190000,
+    "supplier": "Disperfumes",
+    "image": "https://disperfumes.com/wp-content/uploads/2026/04/1_b3bdec2a-ca5b-4926-b88f-e394c116ea03.webp",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-406",
