@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 23/12/2026 12:31 AM
+// Actualizado: 23/12/2026 03:39 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -11677,8 +11677,8 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "273 hombre (tester) , sin Caja Ni tapa",
     "brand": "Fred Hayman",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 145000,
-    "basePrice": 85000,
+    "price": 180000,
+    "basePrice": 120000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2024/12/273-hombre.jpg",
     "compared": false,
