@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 23/12/2026 08:22 PM
+// Actualizado: 24/12/2026 01:04 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -5145,7 +5145,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-357",
@@ -19185,7 +19185,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-585",
@@ -31372,10 +31372,10 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Lattafa Eclaire Banoffi",
     "brand": "lattafa",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 209800,
-    "basePrice": 149800,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2025/11/1_825233c8-4b5e-4433-aec2-19677676b592.webp",
+    "price": 270000,
+    "basePrice": 210000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_825233c8-4b5e-4433-aec2-19677676b592.jpg?v=1760189974",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,

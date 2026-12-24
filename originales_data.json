@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "23/12/2026 08:22 PM",
+    "lastUpdated": "24/12/2026 01:04 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -6015,9 +6015,9 @@
       "compared": false,
       "priceDisfragancias": 179000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_1768b07e-e648-4e94-8765-abc98229e5f9.jpg?v=1762269300"
     },
     {
@@ -21927,9 +21927,9 @@
       "compared": false,
       "priceDisfragancias": 649000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_81ab464c-1450-490f-908c-59f850688a0b.jpg?v=1773457112"
     },
     {
@@ -35741,17 +35741,17 @@
       "name": "Lattafa Eclaire Banoffi",
       "brand": "lattafa",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 149800,
-      "price": 209800,
+      "basePrice": 210000,
+      "price": 270000,
       "margin": 60000,
-      "supplier": "Disperfumes",
+      "supplier": "Disfragancias",
       "compared": true,
       "priceDisfragancias": 210000,
-      "priceDisperfumes": 149800,
+      "priceDisperfumes": 250000,
       "stockDisfragancias": true,
-      "stockDisperfumes": true,
+      "stockDisperfumes": false,
       "inStock": true,
-      "image": "https://disperfumes.com/wp-content/uploads/2025/11/1_825233c8-4b5e-4433-aec2-19677676b592.webp"
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_825233c8-4b5e-4433-aec2-19677676b592.jpg?v=1760189974"
     },
     {
       "id": "orig-892",
