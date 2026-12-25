@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "24/12/2026 06:10 PM",
+    "lastUpdated": "25/12/2026 01:00 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -9347,9 +9347,9 @@
       "compared": false,
       "priceDisfragancias": 490000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/212vipblack_SET_DE_REGALO.jpg?v=1773196353"
     },
     {
