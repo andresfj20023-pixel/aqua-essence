@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 26/12/2026 05:13 PM
+// Actualizado: 26/12/2026 09:17 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -4020,15 +4020,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1500",
-    "name": "Odyssey Aqua Edition EXTRAGRANDE , 200 MILILITROS",
+    "name": "Odyssey Aqua",
     "brand": "Armaf",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 330000,
-    "basePrice": 270000,
+    "price": 230000,
+    "basePrice": 170000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/armaf-odyssey-aqua-edition-2.webp",
     "compared": false,
@@ -4065,7 +4065,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1501",
@@ -10357,15 +10357,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Dolce & Gabbana Pour Homme Intenso 125 ml",
     "brand": "Dolce & Gabbana",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 259800,
-    "basePrice": 199800,
+    "price": 440000,
+    "basePrice": 380000,
     "supplier": "Disperfumes",
     "image": "https://disperfumes.com/wp-content/uploads/2025/01/Dolce-gabanna-intenso-2.webp",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1246",
@@ -31507,15 +31507,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Lattafa King of Arabia",
     "brand": "lattafa",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 350000,
-    "basePrice": 290000,
+    "price": 370000,
+    "basePrice": 310000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Lattafa_king_of_Arabia.jpg?v=1798031259",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-407",
