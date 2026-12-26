@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 26/12/2026 09:19 AM
+// Actualizado: 26/12/2026 05:13 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -7545,7 +7545,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1366",
@@ -29347,10 +29347,10 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Valentino Vendetta Uomo",
     "brand": "Valentino",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 359800,
-    "basePrice": 299800,
-    "supplier": "Disperfumes",
-    "image": "https://disperfumes.com/wp-content/uploads/2025/01/UOMO.jpg",
+    "price": 759000,
+    "basePrice": 699000,
+    "supplier": "Disfragancias",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/ValentinoVendettaUomo.jpg?v=1794603893",
     "compared": true,
     "badge": "Original 100%",
     "isBestseller": false,
@@ -31150,7 +31150,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "price": 350000,
     "basePrice": 290000,
     "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LattafaAnghamSecondSong_2.png?v=1774929789",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Lattafa_Angham_Second_Song.jpg?v=1798291250",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "26/12/2026 09:19 AM",
+    "lastUpdated": "26/12/2026 05:13 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -8736,8 +8736,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 390000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2025/03/212_VIP_Black_Elixir_f9351da2-8181-4e49-9e5d-b1f76312c5d9.webp"
     },
     {
@@ -33446,17 +33446,17 @@
       "name": "Valentino Vendetta Uomo",
       "brand": "Valentino",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 299800,
-      "price": 359800,
+      "basePrice": 699000,
+      "price": 759000,
       "margin": 60000,
-      "supplier": "Disperfumes",
+      "supplier": "Disfragancias",
       "compared": true,
       "priceDisfragancias": 699000,
       "priceDisperfumes": 299800,
       "stockDisfragancias": true,
-      "stockDisperfumes": true,
+      "stockDisperfumes": false,
       "inStock": true,
-      "image": "https://disperfumes.com/wp-content/uploads/2025/01/UOMO.jpg"
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/ValentinoVendettaUomo.jpg?v=1794603893"
     },
     {
       "id": "orig-1419",
@@ -35496,7 +35496,7 @@
       "stockDisfragancias": false,
       "stockDisperfumes": null,
       "inStock": false,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LattafaAnghamSecondSong_2.png?v=1774929789"
+      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Lattafa_Angham_Second_Song.jpg?v=1798291250"
     },
     {
       "id": "orig-877",
