@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 26/12/2026 09:17 PM
+// Actualizado: 27/12/2026 03:48 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -25192,15 +25192,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Rabanne One Million Black",
     "brand": "Paco Rabanne",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 709000,
-    "basePrice": 649000,
+    "price": 419000,
+    "basePrice": 359000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/RabanneOneMillionBlack.jpg?v=1787945304",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-1093",
