@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "28/12/2026 12:29 AM",
+    "lastUpdated": "28/12/2026 10:43 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -26602,9 +26602,9 @@
       "compared": false,
       "priceDisfragancias": 550000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Narcisorodriguezpuremuscblanc.jpg?v=1787144269"
     },
     {
