@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "28/12/2026 10:43 AM",
+    "lastUpdated": "28/12/2026 09:54 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -10640,8 +10640,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 169800,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2024/02/DSQARED2-RED-WOOD.jpg"
     },
     {
@@ -14362,9 +14362,9 @@
       "compared": false,
       "priceDisfragancias": 550000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/tommy_247eef30-44ef-4efa-9bb2-e75d7eb4c189.jpg?v=1763049398"
     },
     {
