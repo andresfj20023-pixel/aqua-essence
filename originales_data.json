@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "28/12/2026 09:54 PM",
+    "lastUpdated": "29/12/2026 05:32 AM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -134,17 +134,17 @@
       "name": "Afnan 9 PM Night Out",
       "brand": "Afnan",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 349000,
-      "price": 409000,
+      "basePrice": 290000,
+      "price": 350000,
       "margin": 60000,
-      "supplier": "Disfragancias",
+      "supplier": "Disperfumes",
       "compared": true,
       "priceDisfragancias": 349000,
       "priceDisperfumes": 290000,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": false,
-      "inStock": true,
-      "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LV_Ombre_Nomade_6.jpg?v=1785510545",
+      "inStock": false,
+      "image": "https://disperfumes.com/wp-content/uploads/2026/03/Afnan_9_PM_Night_Out_COLOMBIA.webp",
       "isBestseller": true,
       "rank": 7,
       "badge": "🔥 Más Vendido"

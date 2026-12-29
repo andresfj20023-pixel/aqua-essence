@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 28/12/2026 09:54 PM
+// Actualizado: 29/12/2026 05:32 AM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -97,15 +97,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Afnan 9 PM Night Out",
     "brand": "Afnan",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 409000,
-    "basePrice": 349000,
-    "supplier": "Disfragancias",
-    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/LV_Ombre_Nomade_6.jpg?v=1785510545",
+    "price": 350000,
+    "basePrice": 290000,
+    "supplier": "Disperfumes",
+    "image": "https://disperfumes.com/wp-content/uploads/2026/03/Afnan_9_PM_Night_Out_COLOMBIA.webp",
     "compared": true,
     "badge": "🔥 Más Vendido",
     "isBestseller": true,
     "rank": 7,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-5",
