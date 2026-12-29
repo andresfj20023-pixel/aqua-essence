@@ -1,5 +1,5 @@
 // Catálogo Oficial de Perfumes Originales Aqua Essence
-// Actualizado: 29/12/2026 02:23 PM
+// Actualizado: 29/12/2026 09:41 PM
 
 const ORIGINAL_PRODUCTS_DATA = [
   {
@@ -8070,7 +8070,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-601",
@@ -8385,7 +8385,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1404",
@@ -21600,7 +21600,7 @@ const ORIGINAL_PRODUCTS_DATA = [
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": "orig-1388",
@@ -31042,15 +31042,15 @@ const ORIGINAL_PRODUCTS_DATA = [
     "name": "Giorgio Armani Acqua di Gio Profondo EDT",
     "brand": "armani",
     "variant": "100% Original Sellado · Código Batch",
-    "price": 570000,
-    "basePrice": 510000,
+    "price": 480000,
+    "basePrice": 420000,
     "supplier": "Disfragancias",
     "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Giorgio_Armani_Acqua_di_Gio_Profondo_EDT.jpg?v=1775619573",
     "compared": false,
     "badge": "Original 100%",
     "isBestseller": false,
     "rank": 9999,
-    "inStock": true
+    "inStock": false
   },
   {
     "id": "orig-519",

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "29/12/2026 02:23 PM",
+    "lastUpdated": "29/12/2026 09:41 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -9330,9 +9330,9 @@
       "compared": false,
       "priceDisfragancias": 450000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/CHSET.png?v=1758983302"
     },
     {
@@ -9687,9 +9687,9 @@
       "compared": false,
       "priceDisfragancias": 950000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/1_9a2b0202-caad-4283-aeb0-fb5381e9a1f4.jpg?v=1759720834"
     },
     {
@@ -24664,9 +24664,9 @@
       "compared": false,
       "priceDisfragancias": 1249000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Matiere_Premiere_Vanilla_Powder_Extrait.jpg?v=1765301865"
     },
     {
@@ -35367,16 +35367,16 @@
       "name": "Giorgio Armani Acqua di Gio Profondo EDT",
       "brand": "armani",
       "variant": "100% Original Sellado · Código Batch",
-      "basePrice": 510000,
-      "price": 570000,
+      "basePrice": 420000,
+      "price": 480000,
       "margin": 60000,
       "supplier": "Disfragancias",
       "compared": false,
-      "priceDisfragancias": 510000,
+      "priceDisfragancias": 420000,
       "priceDisperfumes": null,
-      "stockDisfragancias": true,
+      "stockDisfragancias": false,
       "stockDisperfumes": null,
-      "inStock": true,
+      "inStock": false,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Giorgio_Armani_Acqua_di_Gio_Profondo_EDT.jpg?v=1775619573"
     },
     {
