@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "30/12/2026 04:31 AM",
+    "lastUpdated": "30/12/2026 01:30 PM",
     "marginCOP": 60000,
     "totalOriginals": 2129,
     "sources": [
@@ -30733,9 +30733,9 @@
       "compared": false,
       "priceDisfragancias": 199000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/RayhaanLion.png?v=1776442611"
     },
     {
