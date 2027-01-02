@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "01/01/2027 07:19 PM",
+    "lastUpdated": "02/01/2027 01:48 AM",
     "marginCOP": 60000,
     "totalOriginals": 2133,
     "sources": [
@@ -8226,8 +8226,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 120000,
       "stockDisfragancias": null,
-      "stockDisperfumes": false,
-      "inStock": false,
+      "stockDisperfumes": true,
+      "inStock": true,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/CALVIN-KLEIN-CK-IN2U-EDT-DAMA-2.jpg"
     },
     {
