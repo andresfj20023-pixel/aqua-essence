@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "02/01/2027 09:49 AM",
+    "lastUpdated": "02/01/2027 05:47 PM",
     "marginCOP": 60000,
     "totalOriginals": 2133,
     "sources": [
@@ -2921,9 +2921,9 @@
       "compared": false,
       "priceDisfragancias": 380000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Another_lab_artic_22_3.jpg?v=1798751685"
     },
     {
@@ -2972,9 +2972,9 @@
       "compared": false,
       "priceDisfragancias": 380000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Another_lab_jeddah_90_1.jpg?v=1798752349"
     },
     {
@@ -3992,9 +3992,9 @@
       "compared": false,
       "priceDisfragancias": 349000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/armaf_club_de_nuit_bling_gold.jpg?v=1798735771"
     },
     {
@@ -4077,9 +4077,9 @@
       "compared": false,
       "priceDisfragancias": 349000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Armaf_Club_de_Nuit_Timeless.jpg?v=1798735047"
     },
     {
@@ -4281,9 +4281,9 @@
       "compared": false,
       "priceDisfragancias": 290000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/armaf_odyssey_diam.jpg?v=1798736833"
     },
     {
@@ -7342,8 +7342,8 @@
       "priceDisfragancias": null,
       "priceDisperfumes": 195000,
       "stockDisfragancias": null,
-      "stockDisperfumes": true,
-      "inStock": true,
+      "stockDisperfumes": false,
+      "inStock": false,
       "image": "https://disperfumes.com/wp-content/uploads/2022/11/BURBERRY-FOR-WOMEN-EDP-DAMA-2.jpg"
     },
     {
@@ -9466,9 +9466,9 @@
       "compared": false,
       "priceDisfragancias": 530000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/set212viprose.jpg?v=1796742379"
     },
     {
@@ -14243,9 +14243,9 @@
       "compared": false,
       "priceDisfragancias": 449000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/gameof_spades_facecard.jpg?v=1798741977"
     },
     {
@@ -14260,9 +14260,9 @@
       "compared": false,
       "priceDisfragancias": 449000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Game_of_spades_full_house_extrait.jpg?v=1798739965"
     },
     {
@@ -14277,9 +14277,9 @@
       "compared": false,
       "priceDisfragancias": 449000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Game_of_Spades_Green_Sapphire_Extrait.jpg?v=1798744759"
     },
     {
@@ -14294,9 +14294,9 @@
       "compared": false,
       "priceDisfragancias": 449000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/game_of_spades_payout.jpg?v=1798743046"
     },
     {
@@ -14328,9 +14328,9 @@
       "compared": false,
       "priceDisfragancias": 449000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/game_of_spades_double_down.jpg?v=1798749388"
     },
     {
@@ -16708,9 +16708,9 @@
       "compared": false,
       "priceDisfragancias": 1590000,
       "priceDisperfumes": null,
-      "stockDisfragancias": false,
+      "stockDisfragancias": true,
       "stockDisperfumes": null,
-      "inStock": false,
+      "inStock": true,
       "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/initio_oud_for_grace.jpg?v=1798753983"
     },
     {
